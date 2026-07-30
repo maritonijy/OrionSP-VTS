@@ -66,5 +66,10 @@ namespace Vulcanizing_Shop
         {
             ClearHelper.ClearText(UsernameTextBox, PasswordTextBox);
         }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
