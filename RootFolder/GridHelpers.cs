@@ -17,6 +17,16 @@ namespace Vulcanizing_Shop.RootFolder
                 DataGridView itemGrid = new DataGridView { Dock = DockStyle.Fill };
                 itemGrid.DataSource = DatabaseHelper.GetTable(tableName, orderBy);
 
+                // Default: columns auto-size to fit content
+                itemGrid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
+
+                // Force ItemName and BrandName to expand
+                if (itemGrid.Columns.Contains("ItemName"))
+                    itemGrid.Columns["ItemName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+
+                if (itemGrid.Columns.Contains("BrandName"))
+                    itemGrid.Columns["BrandName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+
                 // Styling
                 itemGrid.DefaultCellStyle.Font = new Font("Segoe UI", 10, FontStyle.Bold);
                 itemGrid.DefaultCellStyle.ForeColor = Color.Black;
