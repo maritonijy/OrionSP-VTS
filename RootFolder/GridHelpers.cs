@@ -14,34 +14,34 @@ namespace Vulcanizing_Shop.RootFolder
 
             public static DataGridView CreateGrid(string tableName, string orderBy = "Id ASC")
             {
-                DataGridView itemGrid = new DataGridView { Dock = DockStyle.Fill };
-                itemGrid.DataSource = DatabaseHelper.GetTable(tableName, orderBy);
+                DataGridView tableGrid = new DataGridView { Dock = DockStyle.Fill };
+                tableGrid.DataSource = DatabaseHelper.GetTable(tableName, orderBy);
 
                 // Default: columns auto-size to fit content
-                itemGrid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
+                tableGrid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
 
                 // Force ItemName and BrandName to expand
-                if (itemGrid.Columns.Contains("ItemName"))
-                    itemGrid.Columns["ItemName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+                if (tableGrid.Columns.Contains("ItemName"))
+                    tableGrid.Columns["ItemName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
-                if (itemGrid.Columns.Contains("BrandName"))
-                    itemGrid.Columns["BrandName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+                if (tableGrid.Columns.Contains("BrandName"))
+                    tableGrid.Columns["BrandName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
                 // Styling
-                itemGrid.DefaultCellStyle.Font = new Font("Segoe UI", 10, FontStyle.Bold);
-                itemGrid.DefaultCellStyle.ForeColor = Color.Black;
-                itemGrid.DefaultCellStyle.BackColor = Color.White;
-                itemGrid.AlternatingRowsDefaultCellStyle.BackColor = Color.MistyRose;
+                tableGrid.DefaultCellStyle.Font = new Font("Segoe UI", 10, FontStyle.Bold);
+                tableGrid.DefaultCellStyle.ForeColor = Color.Black;
+                tableGrid.DefaultCellStyle.BackColor = Color.White;
+                tableGrid.AlternatingRowsDefaultCellStyle.BackColor = Color.MistyRose;
 
-                itemGrid.ColumnHeadersDefaultCellStyle.BackColor = Color.Ivory;
-                itemGrid.ColumnHeadersDefaultCellStyle.ForeColor = Color.Black;
-                itemGrid.ColumnHeadersDefaultCellStyle.Font = new Font("Segoe UI", 11, FontStyle.Bold);
-                itemGrid.EnableHeadersVisualStyles = false;
+                tableGrid.ColumnHeadersDefaultCellStyle.BackColor = Color.Ivory;
+                tableGrid.ColumnHeadersDefaultCellStyle.ForeColor = Color.Black;
+                tableGrid.ColumnHeadersDefaultCellStyle.Font = new Font("Segoe UI", 11, FontStyle.Bold);
+                tableGrid.EnableHeadersVisualStyles = false;
 
                 // Context menu
-                GridHelpers.AttachCopyIdContextMenu(itemGrid, "Id");
+                GridHelpers.AttachCopyIdContextMenu(tableGrid, "Id");
 
-                return itemGrid;
+                return tableGrid;
             }
         }
 

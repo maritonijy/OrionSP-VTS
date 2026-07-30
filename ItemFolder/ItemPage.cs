@@ -21,7 +21,7 @@ namespace Vulcanizing_Shop
 {
     public partial class ItemPage : UserControl
     {
-        private DataGridView itemGrid;
+        private DataGridView tableGrid;
 
         public ItemPage()
         {
@@ -30,8 +30,8 @@ namespace Vulcanizing_Shop
             InitializeComponent();
 
             ItemPanel.Controls.Clear();
-            itemGrid = GridHelper.CreateGrid("Items", "Id ASC");
-            ItemPanel.Controls.Add(itemGrid);
+            tableGrid = GridHelper.CreateGrid("Items", "Id ASC");
+            ItemPanel.Controls.Add(tableGrid);
 
             //Load all items immediately
 
@@ -68,13 +68,13 @@ namespace Vulcanizing_Shop
 
             if (string.IsNullOrWhiteSpace(keyword))
             {
-                itemGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
+                tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
 
             }
             else
             {
                 DataTable results = DatabaseHelper.SearchItems(keyword);
-                itemGrid.DataSource = results;
+                tableGrid.DataSource = results;
             }
 
         }
@@ -82,21 +82,21 @@ namespace Vulcanizing_Shop
         private void RadioButtonASC_CheckedChanged(object sender, EventArgs e)
         {
             ItemPanel.Controls.Clear();
-            itemGrid = GridHelper.CreateGrid("Items", "Id ASC");
-            ItemPanel.Controls.Add(itemGrid);
+            tableGrid = GridHelper.CreateGrid("Items", "Id ASC");
+            ItemPanel.Controls.Add(tableGrid);
 
             //Add this line
-            itemGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
+            tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
         }
 
         private void RadioButtonDESC_CheckedChanged(object sender, EventArgs e)
         {
             ItemPanel.Controls.Clear();
-            itemGrid = GridHelper.CreateGrid("Items", "Id DESC");
-            ItemPanel.Controls.Add(itemGrid);
+            tableGrid = GridHelper.CreateGrid("Items", "Id DESC");
+            ItemPanel.Controls.Add(tableGrid);
 
             // Add this line
-            itemGrid.DataSource = DatabaseHelper.GetTable("Items", "Id DESC");
+            tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id DESC");
         }
 
 
@@ -108,12 +108,12 @@ namespace Vulcanizing_Shop
             {
                 // Reload all rows when empty
 
-                itemGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
+                tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
             }
             else
             {
                 // Filter by ID or ItemName
-                itemGrid.DataSource = DatabaseHelper.SearchItems(keyword);
+                tableGrid.DataSource = DatabaseHelper.SearchItems(keyword);
             }
 
         }
