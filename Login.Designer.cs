@@ -42,11 +42,16 @@
             iconPictureBox2 = new FontAwesome.Sharp.IconPictureBox();
             panel1 = new Panel();
             panel2 = new Panel();
+            pictureBox2 = new PictureBox();
+            label4 = new Label();
+            label5 = new Label();
+            label6 = new Label();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)iconPictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)iconPictureBox2).BeginInit();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // LoginButon
@@ -85,7 +90,7 @@
             UsernameLabel.BackColor = Color.Transparent;
             UsernameLabel.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             UsernameLabel.ForeColor = Color.FromArgb(31, 31, 31);
-            UsernameLabel.Location = new Point(1186, 511);
+            UsernameLabel.Location = new Point(1186, 523);
             UsernameLabel.Margin = new Padding(2, 0, 2, 0);
             UsernameLabel.Name = "UsernameLabel";
             UsernameLabel.Size = new Size(87, 23);
@@ -127,12 +132,12 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(34, 34, 34);
-            label2.Location = new Point(1260, 397);
+            label2.Location = new Point(1294, 397);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(266, 50);
+            label2.Size = new Size(209, 50);
             label2.TabIndex = 8;
-            label2.Text = "HELLO ADMIN";
+            label2.Text = "WELCOME!";
             label2.Click += label2_Click;
             // 
             // label1
@@ -167,7 +172,7 @@
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI Semibold", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.FromArgb(31, 31, 31);
-            label3.Location = new Point(1186, 604);
+            label3.Location = new Point(1186, 616);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
             label3.Size = new Size(82, 23);
@@ -224,6 +229,57 @@
             panel2.TabIndex = 17;
             panel2.Paint += panel2_Paint;
             // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Transparent;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(-48, 12);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(1030, 793);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 18;
+            pictureBox2.TabStop = false;
+            // 
+            // label4
+            // 
+            label4.Anchor = AnchorStyles.Top;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Segoe UI Variable Display", 31.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.Maroon;
+            label4.Location = new Point(324, 658);
+            label4.Margin = new Padding(2, 0, 2, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(301, 70);
+            label4.TabIndex = 19;
+            label4.Text = "ORION-SP";
+            // 
+            // label5
+            // 
+            label5.Anchor = AnchorStyles.Top;
+            label5.BackColor = Color.Transparent;
+            label5.Font = new Font("Segoe UI", 19.8000011F);
+            label5.ForeColor = Color.Black;
+            label5.Location = new Point(89, 721);
+            label5.Margin = new Padding(2, 0, 2, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(767, 94);
+            label5.TabIndex = 20;
+            label5.Text = "₊✩°｡⋆˚⁺★ Vulcanizing and  Tire Shop ★⁺˚⋆｡°✩₊";
+            label5.Click += label5_Click;
+            // 
+            // label6
+            // 
+            label6.Anchor = AnchorStyles.Top;
+            label6.BackColor = Color.Transparent;
+            label6.Font = new Font("Segoe UI", 15F);
+            label6.ForeColor = Color.DimGray;
+            label6.Location = new Point(324, 779);
+            label6.Margin = new Padding(2, 0, 2, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(282, 84);
+            label6.TabIndex = 21;
+            label6.Text = "POINT OF SALE SYSTEM";
+            // 
             // MainForm
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -231,6 +287,10 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1898, 1029);
+            Controls.Add(label6);
+            Controls.Add(label5);
+            Controls.Add(label4);
+            Controls.Add(pictureBox2);
             Controls.Add(label3);
             Controls.Add(label1);
             Controls.Add(label2);
@@ -256,6 +316,7 @@
             panel1.PerformLayout();
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -275,5 +336,9 @@
         private FontAwesome.Sharp.IconPictureBox iconPictureBox2;
         private Panel panel1;
         private Panel panel2;
+        private PictureBox pictureBox2;
+        private Label label4;
+        private Label label5;
+        private Label label6;
     }
 }
