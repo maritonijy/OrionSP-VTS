@@ -16,7 +16,9 @@ namespace Vulcanizing_Shop.RootFolder
             {
                 conn.Open();
 
-                string query = $"SELECT * FROM {tableName} ORDER BY {orderBy}";
+                
+                string query = $"SELECT Id, ItemName, Category, BrandName, Unit, UnitCost FROM {tableName} ORDER BY {orderBy}";
+
 
                 using (SqlCommand cmd = new SqlCommand(query, conn))
                 using (SqlDataAdapter adapter = new SqlDataAdapter(cmd))
