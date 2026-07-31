@@ -78,6 +78,7 @@
             EditButton.TabIndex = 8;
             EditButton.Text = "Edit";
             EditButton.UseVisualStyleBackColor = false;
+            EditButton.Click += EditButton_Click;
             // 
             // DeleteButton
             // 
@@ -102,6 +103,7 @@
             CreateButton.TabIndex = 7;
             CreateButton.Text = "Create";
             CreateButton.UseVisualStyleBackColor = false;
+            CreateButton.Click += CreateButton_Click;
             // 
             // SearchItemTextBox
             // 
