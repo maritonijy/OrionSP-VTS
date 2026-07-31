@@ -1,6 +1,6 @@
 ﻿namespace Vulcanizing_Shop.SupplierFolder
 {
-    partial class SupplierPanel
+    partial class SupplierPage
     {
         /// <summary> 
         /// Required designer variable.
@@ -30,12 +30,13 @@
         {
             TopPanel = new Panel();
             radioButton2 = new RadioButton();
-            DeleteButton = new Button();
-            SearchItemTextBox = new TextBox();
-            RadioButtonASC = new RadioButton();
             EditButton = new Button();
-            SearchButton = new Button();
+            DeleteButton = new Button();
             CreateButton = new Button();
+            SearchItemTextBox = new TextBox();
+            SearchButton = new Button();
+            RadioButtonASC = new RadioButton();
+            SupplierPanel = new Panel();
             TopPanel.SuspendLayout();
             SuspendLayout();
             // 
@@ -58,7 +59,7 @@
             // 
             radioButton2.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             radioButton2.AutoSize = true;
-            radioButton2.Location = new Point(1255, 69);
+            radioButton2.Location = new Point(1269, 70);
             radioButton2.Name = "radioButton2";
             radioButton2.Size = new Size(80, 29);
             radioButton2.TabIndex = 6;
@@ -66,32 +67,66 @@
             radioButton2.Text = "DESC";
             radioButton2.UseVisualStyleBackColor = true;
             // 
+            // EditButton
+            // 
+            EditButton.BackColor = Color.Maroon;
+            EditButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            EditButton.ForeColor = SystemColors.ControlLightLight;
+            EditButton.Location = new Point(280, 20);
+            EditButton.Name = "EditButton";
+            EditButton.Size = new Size(146, 52);
+            EditButton.TabIndex = 8;
+            EditButton.Text = "Edit";
+            EditButton.UseVisualStyleBackColor = false;
+            // 
             // DeleteButton
             // 
             DeleteButton.BackColor = Color.Maroon;
             DeleteButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             DeleteButton.ForeColor = SystemColors.ControlLightLight;
-            DeleteButton.Location = new Point(491, 19);
+            DeleteButton.Location = new Point(505, 20);
             DeleteButton.Name = "DeleteButton";
             DeleteButton.Size = new Size(146, 52);
             DeleteButton.TabIndex = 9;
             DeleteButton.Text = "Delete";
             DeleteButton.UseVisualStyleBackColor = false;
             // 
+            // CreateButton
+            // 
+            CreateButton.BackColor = Color.Maroon;
+            CreateButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            CreateButton.ForeColor = SystemColors.ControlLightLight;
+            CreateButton.Location = new Point(53, 20);
+            CreateButton.Name = "CreateButton";
+            CreateButton.Size = new Size(146, 52);
+            CreateButton.TabIndex = 7;
+            CreateButton.Text = "Create";
+            CreateButton.UseVisualStyleBackColor = false;
+            // 
             // SearchItemTextBox
             // 
             SearchItemTextBox.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             SearchItemTextBox.ForeColor = SystemColors.InactiveCaption;
-            SearchItemTextBox.Location = new Point(908, 31);
+            SearchItemTextBox.Location = new Point(922, 32);
             SearchItemTextBox.Name = "SearchItemTextBox";
             SearchItemTextBox.Size = new Size(238, 31);
             SearchItemTextBox.TabIndex = 11;
+            // 
+            // SearchButton
+            // 
+            SearchButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            SearchButton.Location = new Point(775, 29);
+            SearchButton.Name = "SearchButton";
+            SearchButton.Size = new Size(112, 34);
+            SearchButton.TabIndex = 10;
+            SearchButton.Text = "Search";
+            SearchButton.UseVisualStyleBackColor = true;
             // 
             // RadioButtonASC
             // 
             RadioButtonASC.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             RadioButtonASC.AutoSize = true;
-            RadioButtonASC.Location = new Point(1255, 19);
+            RadioButtonASC.Location = new Point(1269, 20);
             RadioButtonASC.Name = "RadioButtonASC";
             RadioButtonASC.Size = new Size(70, 29);
             RadioButtonASC.TabIndex = 12;
@@ -99,46 +134,22 @@
             RadioButtonASC.Text = "ASC";
             RadioButtonASC.UseVisualStyleBackColor = true;
             // 
-            // EditButton
-            // 
-            EditButton.BackColor = Color.Maroon;
-            EditButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            EditButton.ForeColor = SystemColors.ControlLightLight;
-            EditButton.Location = new Point(266, 19);
-            EditButton.Name = "EditButton";
-            EditButton.Size = new Size(146, 52);
-            EditButton.TabIndex = 8;
-            EditButton.Text = "Edit";
-            EditButton.UseVisualStyleBackColor = false;
-            // 
-            // SearchButton
-            // 
-            SearchButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            SearchButton.Location = new Point(761, 28);
-            SearchButton.Name = "SearchButton";
-            SearchButton.Size = new Size(112, 34);
-            SearchButton.TabIndex = 10;
-            SearchButton.Text = "Search";
-            SearchButton.UseVisualStyleBackColor = true;
-            // 
-            // CreateButton
-            // 
-            CreateButton.BackColor = Color.Maroon;
-            CreateButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            CreateButton.ForeColor = SystemColors.ControlLightLight;
-            CreateButton.Location = new Point(39, 19);
-            CreateButton.Name = "CreateButton";
-            CreateButton.Size = new Size(146, 52);
-            CreateButton.TabIndex = 7;
-            CreateButton.Text = "Create";
-            CreateButton.UseVisualStyleBackColor = false;
-            // 
             // SupplierPanel
+            // 
+            SupplierPanel.Dock = DockStyle.Fill;
+            SupplierPanel.Location = new Point(0, 114);
+            SupplierPanel.Name = "SupplierPanel";
+            SupplierPanel.Size = new Size(1470, 644);
+            SupplierPanel.TabIndex = 1;
+            SupplierPanel.Paint += SupplierPanel_Paint_1;
+            // 
+            // SupplierPage
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(SupplierPanel);
             Controls.Add(TopPanel);
-            Name = "SupplierPanel";
+            Name = "SupplierPage";
             Size = new Size(1470, 758);
             Load += SupplierPanel_Load;
             TopPanel.ResumeLayout(false);
@@ -156,5 +167,6 @@
         private TextBox SearchItemTextBox;
         private Button SearchButton;
         private RadioButton RadioButtonASC;
+        private Panel SupplierPanel;
     }
 }

@@ -35,7 +35,7 @@
             button11 = new Button();
             button10 = new Button();
             button8 = new Button();
-            button7 = new Button();
+            SupplierButton = new Button();
             button6 = new Button();
             button5 = new Button();
             button4 = new Button();
@@ -44,6 +44,7 @@
             panel4 = new Panel();
             panel3 = new Panel();
             panel2 = new Panel();
+            pictureBox1 = new PictureBox();
             ItemButton = new Button();
             panel5 = new Panel();
             MainPanel = new Panel();
@@ -55,14 +56,13 @@
             flowLayoutPanel2 = new FlowLayoutPanel();
             flowLayoutPanel3 = new FlowLayoutPanel();
             backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
-            pictureBox1 = new PictureBox();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel5.SuspendLayout();
             MainPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)DataGridViewSummarize).BeginInit();
             flowLayoutPanel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -73,7 +73,7 @@
             panel1.Controls.Add(button11);
             panel1.Controls.Add(button10);
             panel1.Controls.Add(button8);
-            panel1.Controls.Add(button7);
+            panel1.Controls.Add(SupplierButton);
             panel1.Controls.Add(button6);
             panel1.Controls.Add(button5);
             panel1.Controls.Add(button4);
@@ -156,18 +156,19 @@
             button8.Text = "Services";
             button8.UseVisualStyleBackColor = false;
             // 
-            // button7
+            // SupplierButton
             // 
-            button7.BackColor = Color.Ivory;
-            button7.Cursor = Cursors.Hand;
-            button7.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button7.ForeColor = SystemColors.ActiveCaptionText;
-            button7.Location = new Point(59, 764);
-            button7.Name = "button7";
-            button7.Size = new Size(210, 46);
-            button7.TabIndex = 9;
-            button7.Text = "Supplier";
-            button7.UseVisualStyleBackColor = false;
+            SupplierButton.BackColor = Color.Ivory;
+            SupplierButton.Cursor = Cursors.Hand;
+            SupplierButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            SupplierButton.ForeColor = SystemColors.ActiveCaptionText;
+            SupplierButton.Location = new Point(59, 764);
+            SupplierButton.Name = "SupplierButton";
+            SupplierButton.Size = new Size(210, 46);
+            SupplierButton.TabIndex = 9;
+            SupplierButton.Text = "Supplier";
+            SupplierButton.UseVisualStyleBackColor = false;
+            SupplierButton.Click += button7_Click;
             // 
             // button6
             // 
@@ -259,6 +260,17 @@
             panel2.Name = "panel2";
             panel2.Size = new Size(318, 144);
             panel2.TabIndex = 0;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Dock = DockStyle.Fill;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(318, 144);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
             // 
             // ItemButton
             // 
@@ -359,17 +371,6 @@
             flowLayoutPanel3.Size = new Size(76, 0);
             flowLayoutPanel3.TabIndex = 2;
             // 
-            // pictureBox1
-            // 
-            pictureBox1.Dock = DockStyle.Fill;
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(0, 0);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(318, 144);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
-            // 
             // HomeForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -384,11 +385,11 @@
             Load += HomeForm_Load;
             panel1.ResumeLayout(false);
             panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             panel5.ResumeLayout(false);
             MainPanel.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)DataGridViewSummarize).EndInit();
             flowLayoutPanel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
@@ -416,7 +417,7 @@
         private Button button3;
         private Button button10;
         private Button button8;
-        private Button button7;
+        private Button SupplierButton;
         private Button button6;
         private Button button5;
         private Button button13;

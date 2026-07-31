@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Vulcanizing_Shop.RootFolder;
+using Vulcanizing_Shop.SupplierFolder;
 
 namespace Vulcanizing_Shop
 {
@@ -62,6 +63,11 @@ namespace Vulcanizing_Shop
         private void pictureBox2_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            PageLoader.LoadPage(MainPanel, new SupplierPage());
         }
     }
 }

@@ -10,3 +10,4 @@ obj/
 *.exe
 *.dll
 *.db
+*App.config

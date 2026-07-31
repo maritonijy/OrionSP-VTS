@@ -30,13 +30,13 @@
         {
             components = new System.ComponentModel.Container();
             panel3 = new Panel();
-            DeleteButton = new Button();
-            EditButton = new Button();
-            CreateButton = new Button();
             radioButton2 = new RadioButton();
-            SearchButton = new Button();
+            DeleteButton = new Button();
             SearchItemTextBox = new TextBox();
             RadioButtonASC = new RadioButton();
+            EditButton = new Button();
+            SearchButton = new Button();
+            CreateButton = new Button();
             ItemPanel = new Panel();
             GridContextMenu = new ContextMenuStrip(components);
             copyIDToolStripMenuItem = new ToolStripMenuItem();
@@ -58,45 +58,7 @@
             panel3.Name = "panel3";
             panel3.Size = new Size(1472, 113);
             panel3.TabIndex = 0;
-            // 
-            // DeleteButton
-            // 
-            DeleteButton.BackColor = Color.Maroon;
-            DeleteButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            DeleteButton.ForeColor = SystemColors.ControlLightLight;
-            DeleteButton.Location = new Point(518, 21);
-            DeleteButton.Name = "DeleteButton";
-            DeleteButton.Size = new Size(146, 52);
-            DeleteButton.TabIndex = 2;
-            DeleteButton.Text = "Delete";
-            DeleteButton.UseVisualStyleBackColor = false;
-            DeleteButton.Click += DeleteButton_Click;
-            // 
-            // EditButton
-            // 
-            EditButton.BackColor = Color.Maroon;
-            EditButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            EditButton.ForeColor = SystemColors.ControlLightLight;
-            EditButton.Location = new Point(293, 21);
-            EditButton.Name = "EditButton";
-            EditButton.Size = new Size(146, 52);
-            EditButton.TabIndex = 1;
-            EditButton.Text = "Edit";
-            EditButton.UseVisualStyleBackColor = false;
-            EditButton.Click += EditButton_Click;
-            // 
-            // CreateButton
-            // 
-            CreateButton.BackColor = Color.Maroon;
-            CreateButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            CreateButton.ForeColor = SystemColors.ControlLightLight;
-            CreateButton.Location = new Point(66, 21);
-            CreateButton.Name = "CreateButton";
-            CreateButton.Size = new Size(146, 52);
-            CreateButton.TabIndex = 0;
-            CreateButton.Text = "Create";
-            CreateButton.UseVisualStyleBackColor = false;
-            CreateButton.Click += CreateButton_Click;
+            panel3.Paint += panel3_Paint;
             // 
             // radioButton2
             // 
@@ -111,16 +73,18 @@
             radioButton2.UseVisualStyleBackColor = true;
             radioButton2.CheckedChanged += RadioButtonDESC_CheckedChanged;
             // 
-            // SearchButton
+            // DeleteButton
             // 
-            SearchButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            SearchButton.Location = new Point(788, 30);
-            SearchButton.Name = "SearchButton";
-            SearchButton.Size = new Size(112, 34);
-            SearchButton.TabIndex = 3;
-            SearchButton.Text = "Search";
-            SearchButton.UseVisualStyleBackColor = true;
-            SearchButton.Click += SearchButton_Click;
+            DeleteButton.BackColor = Color.Maroon;
+            DeleteButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            DeleteButton.ForeColor = SystemColors.ControlLightLight;
+            DeleteButton.Location = new Point(518, 21);
+            DeleteButton.Name = "DeleteButton";
+            DeleteButton.Size = new Size(146, 52);
+            DeleteButton.TabIndex = 2;
+            DeleteButton.Text = "Delete";
+            DeleteButton.UseVisualStyleBackColor = false;
+            DeleteButton.Click += DeleteButton_Click;
             // 
             // SearchItemTextBox
             // 
@@ -144,6 +108,43 @@
             RadioButtonASC.Text = "ASC";
             RadioButtonASC.UseVisualStyleBackColor = true;
             RadioButtonASC.CheckedChanged += RadioButtonASC_CheckedChanged;
+            // 
+            // EditButton
+            // 
+            EditButton.BackColor = Color.Maroon;
+            EditButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            EditButton.ForeColor = SystemColors.ControlLightLight;
+            EditButton.Location = new Point(293, 21);
+            EditButton.Name = "EditButton";
+            EditButton.Size = new Size(146, 52);
+            EditButton.TabIndex = 1;
+            EditButton.Text = "Edit";
+            EditButton.UseVisualStyleBackColor = false;
+            EditButton.Click += EditButton_Click;
+            // 
+            // SearchButton
+            // 
+            SearchButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            SearchButton.Location = new Point(788, 30);
+            SearchButton.Name = "SearchButton";
+            SearchButton.Size = new Size(112, 34);
+            SearchButton.TabIndex = 3;
+            SearchButton.Text = "Search";
+            SearchButton.UseVisualStyleBackColor = true;
+            SearchButton.Click += SearchButton_Click;
+            // 
+            // CreateButton
+            // 
+            CreateButton.BackColor = Color.Maroon;
+            CreateButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            CreateButton.ForeColor = SystemColors.ControlLightLight;
+            CreateButton.Location = new Point(66, 21);
+            CreateButton.Name = "CreateButton";
+            CreateButton.Size = new Size(146, 52);
+            CreateButton.TabIndex = 0;
+            CreateButton.Text = "Create";
+            CreateButton.UseVisualStyleBackColor = false;
+            CreateButton.Click += CreateButton_Click;
             // 
             // ItemPanel
             // 

@@ -27,6 +27,10 @@ namespace Vulcanizing_Shop.RootFolder
                 if (tableGrid.Columns.Contains("BrandName"))
                     tableGrid.Columns["BrandName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
+
+                if (tableGrid.Columns.Contains("CompanyName"))
+                    tableGrid.Columns["CompanyName."].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+
                 // Styling
                 tableGrid.DefaultCellStyle.Font = new Font("Segoe UI", 10, FontStyle.Bold);
                 tableGrid.DefaultCellStyle.ForeColor = Color.Black;
