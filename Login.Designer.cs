@@ -233,9 +233,9 @@
             // 
             pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(-48, 12);
+            pictureBox2.Location = new Point(-133, -23);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(1030, 793);
+            pictureBox2.Size = new Size(1196, 910);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 18;
             pictureBox2.TabStop = false;
@@ -257,9 +257,9 @@
             // 
             label5.Anchor = AnchorStyles.Top;
             label5.BackColor = Color.Transparent;
-            label5.Font = new Font("Segoe UI", 19.8000011F);
+            label5.Font = new Font("Segoe UI Semibold", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.Black;
-            label5.Location = new Point(89, 721);
+            label5.Location = new Point(90, 717);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
             label5.Size = new Size(767, 94);
