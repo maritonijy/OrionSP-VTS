@@ -93,7 +93,7 @@
             UsernameLabel.Location = new Point(1186, 523);
             UsernameLabel.Margin = new Padding(2, 0, 2, 0);
             UsernameLabel.Name = "UsernameLabel";
-            UsernameLabel.Size = new Size(109, 30);
+            UsernameLabel.Size = new Size(87, 23);
             UsernameLabel.TabIndex = 2;
             UsernameLabel.Text = "Username";
             // 
@@ -106,7 +106,7 @@
             UsernameTextBox.Location = new Point(48, 3);
             UsernameTextBox.Margin = new Padding(2);
             UsernameTextBox.Name = "UsernameTextBox";
-            UsernameTextBox.Size = new Size(350, 30);
+            UsernameTextBox.Size = new Size(350, 25);
             UsernameTextBox.TabIndex = 4;
             UsernameTextBox.TextChanged += UsernameTextBox_TextChanged;
             UsernameTextBox.KeyDown += UsernameTextBox_KeyDown;
@@ -120,7 +120,7 @@
             PasswordTextBox.Location = new Point(49, 3);
             PasswordTextBox.Margin = new Padding(2);
             PasswordTextBox.Name = "PasswordTextBox";
-            PasswordTextBox.Size = new Size(347, 30);
+            PasswordTextBox.Size = new Size(347, 25);
             PasswordTextBox.TabIndex = 5;
             PasswordTextBox.UseSystemPasswordChar = true;
             PasswordTextBox.KeyDown += LoginButton_KeyDown;
@@ -132,12 +132,12 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI Semibold", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(34, 34, 34);
-            label2.Location = new Point(1294, 397);
+            label2.Location = new Point(1242, 387);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(296, 61);
+            label2.Size = new Size(311, 50);
             label2.TabIndex = 8;
-            label2.Text = "WELCOME!!!!";
+            label2.Text = "WELCOME BACK!";
             label2.Click += label2_Click;
             // 
             // label1
@@ -150,7 +150,7 @@
             label1.Location = new Point(1191, 447);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(486, 30);
+            label1.Size = new Size(401, 23);
             label1.TabIndex = 9;
             label1.Text = "Please login to your registered account to continue";
             // 
@@ -158,9 +158,9 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(1235, 226);
+            pictureBox1.Location = new Point(1242, 226);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(318, 188);
+            pictureBox1.Size = new Size(311, 175);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 10;
             pictureBox1.TabStop = false;
@@ -175,7 +175,7 @@
             label3.Location = new Point(1186, 616);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(103, 30);
+            label3.Size = new Size(82, 23);
             label3.TabIndex = 11;
             label3.Text = "Password";
             // 
