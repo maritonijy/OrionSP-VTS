@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Controls;
 
 namespace Vulcanizing_Shop.RootFolder
 {
@@ -41,6 +42,12 @@ namespace Vulcanizing_Shop.RootFolder
                 tableGrid.ColumnHeadersDefaultCellStyle.ForeColor = Color.Black;
                 tableGrid.ColumnHeadersDefaultCellStyle.Font = new Font("Segoe UI", 11, FontStyle.Bold);
                 tableGrid.EnableHeadersVisualStyles = false;
+
+                typeof(DataGridView).InvokeMember("DoubleBuffered",
+                System.Reflection.BindingFlags.NonPublic |
+                System.Reflection.BindingFlags.Instance |
+                System.Reflection.BindingFlags.SetProperty,
+                null, tableGrid, new object[] { true });
 
                 // Context menu
                 GridHelpers.AttachCopyIdContextMenu(tableGrid, "Id");

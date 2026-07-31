@@ -56,7 +56,7 @@
             label6.Location = new Point(862, 73);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(249, 50);
+            label6.Size = new Size(300, 61);
             label6.TabIndex = 35;
             label6.Text = "DELETE ITEM";
             // 
@@ -67,7 +67,7 @@
             TextBoxID.Location = new Point(862, 185);
             TextBoxID.Margin = new Padding(2);
             TextBoxID.Name = "TextBoxID";
-            TextBoxID.Size = new Size(302, 27);
+            TextBoxID.Size = new Size(302, 31);
             TextBoxID.TabIndex = 34;
             TextBoxID.TextChanged += TextBoxID_TextChanged;
             // 
@@ -77,10 +77,10 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(757, 185);
+            label5.Location = new Point(733, 185);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(93, 20);
+            label5.Size = new Size(114, 25);
             label5.TabIndex = 33;
             label5.Text = "Enter the ID";
             // 
@@ -115,7 +115,7 @@
             TextUnitCost.Location = new Point(862, 564);
             TextUnitCost.Margin = new Padding(2);
             TextUnitCost.Name = "TextUnitCost";
-            TextUnitCost.Size = new Size(302, 27);
+            TextUnitCost.Size = new Size(302, 31);
             TextUnitCost.TabIndex = 30;
             TextUnitCost.TextChanged += TextUnitCost_TextChanged;
             // 
@@ -128,7 +128,7 @@
             label4.Location = new Point(757, 566);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(74, 20);
+            label4.Size = new Size(90, 25);
             label4.TabIndex = 29;
             label4.Text = "Unit Cost";
             // 
@@ -139,7 +139,7 @@
             TextBrandName.Location = new Point(862, 406);
             TextBrandName.Margin = new Padding(2);
             TextBrandName.Name = "TextBrandName";
-            TextBrandName.Size = new Size(302, 27);
+            TextBrandName.Size = new Size(302, 31);
             TextBrandName.TabIndex = 28;
             // 
             // label3
@@ -148,10 +148,10 @@
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(757, 408);
+            label3.Location = new Point(734, 406);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(93, 20);
+            label3.Size = new Size(113, 25);
             label3.TabIndex = 27;
             label3.Text = "BrandName";
             // 
@@ -162,7 +162,7 @@
             TextCategory.Location = new Point(862, 334);
             TextCategory.Margin = new Padding(2);
             TextCategory.Name = "TextCategory";
-            TextCategory.Size = new Size(302, 27);
+            TextCategory.Size = new Size(302, 31);
             TextCategory.TabIndex = 26;
             // 
             // label2
@@ -174,7 +174,7 @@
             label2.Location = new Point(757, 336);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(73, 20);
+            label2.Size = new Size(90, 25);
             label2.TabIndex = 25;
             label2.Text = "Category";
             // 
@@ -185,7 +185,7 @@
             TextItemName.Location = new Point(862, 258);
             TextItemName.Margin = new Padding(2);
             TextItemName.Name = "TextItemName";
-            TextItemName.Size = new Size(302, 27);
+            TextItemName.Size = new Size(302, 31);
             TextItemName.TabIndex = 24;
             // 
             // label1
@@ -194,10 +194,10 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(757, 258);
+            label1.Location = new Point(741, 258);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(88, 20);
+            label1.Size = new Size(106, 25);
             label1.TabIndex = 23;
             label1.Text = "Item Name";
             // 
@@ -208,7 +208,7 @@
             TextUnit.Location = new Point(862, 486);
             TextUnit.Margin = new Padding(2);
             TextUnit.Name = "TextUnit";
-            TextUnit.Size = new Size(302, 27);
+            TextUnit.Size = new Size(302, 31);
             TextUnit.TabIndex = 37;
             TextUnit.TextChanged += TextUnit_TextChanged;
             // 
@@ -218,10 +218,10 @@
             Unit.AutoSize = true;
             Unit.BackColor = Color.Transparent;
             Unit.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Unit.Location = new Point(757, 486);
+            Unit.Location = new Point(799, 486);
             Unit.Margin = new Padding(2, 0, 2, 0);
             Unit.Name = "Unit";
-            Unit.Size = new Size(39, 20);
+            Unit.Size = new Size(48, 25);
             Unit.TabIndex = 36;
             Unit.Text = "Unit";
             // 
@@ -246,6 +246,7 @@
             Controls.Add(label2);
             Controls.Add(TextItemName);
             Controls.Add(label1);
+            DoubleBuffered = true;
             Margin = new Padding(2);
             Name = "DeleteItem";
             Size = new Size(1920, 1080);
