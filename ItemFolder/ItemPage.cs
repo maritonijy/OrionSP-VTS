@@ -38,6 +38,8 @@ namespace Vulcanizing_Shop
 
             PlaceHolderHelper.AttachPlaceHolder(SearchItemTextBox, "Enter id or name");
 
+            // Context menu
+            GridHelpers.AttachCopyIdContextMenu(tableGrid, "Id");
         }
         private void ItemPage_Load(object sender, EventArgs e)
         {
@@ -138,5 +140,16 @@ namespace Vulcanizing_Shop
         {
 
         }
+
+        private void GridContextMenu_Opening(object sender, CancelEventArgs e)
+        {
+
+        }
+
+        private void copyIDToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+          
+        }
     }
+
 }

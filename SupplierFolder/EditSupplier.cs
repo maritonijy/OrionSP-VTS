@@ -16,5 +16,10 @@ namespace Vulcanizing_Shop.SupplierFolder
         {
             InitializeComponent();
         }
+
+        private void EditSupplier_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

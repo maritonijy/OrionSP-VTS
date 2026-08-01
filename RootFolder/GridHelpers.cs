@@ -10,6 +10,7 @@ namespace Vulcanizing_Shop.RootFolder
 {
     internal class GridHelpers
     {
+
         internal static class GridHelper
         {
 
@@ -49,8 +50,8 @@ namespace Vulcanizing_Shop.RootFolder
                 System.Reflection.BindingFlags.SetProperty,
                 null, tableGrid, new object[] { true });
 
-                // Context menu
-                GridHelpers.AttachCopyIdContextMenu(tableGrid, "Id");
+                
+                
 
                 return tableGrid;
             }
@@ -58,15 +59,18 @@ namespace Vulcanizing_Shop.RootFolder
 
      
 
-        public static void AttachCopyIdContextMenu(DataGridView grid, string idColumnName = "Id")
+        public static void AttachCopyIdContextMenu(DataGridView grid, string idColumnName)
         {
             
-
             
             ContextMenuStrip menu = new ContextMenuStrip();
-            ToolStripMenuItem copyIdItem = new ToolStripMenuItem("Copy ID");
 
-            copyIdItem.Click += (s, e) =>
+
+            ToolStripMenuItem copyId = new ToolStripMenuItem("Copy ID");
+
+
+
+            copyId.Click += (s, e) =>
             {
                 if (grid.CurrentRow != null)
                 {
@@ -76,7 +80,10 @@ namespace Vulcanizing_Shop.RootFolder
                 }
             };
 
-            menu.Items.Add(copyIdItem);
+            
+
+
+            menu.Items.Add(copyId);
             grid.ContextMenuStrip = menu;
         }
     }

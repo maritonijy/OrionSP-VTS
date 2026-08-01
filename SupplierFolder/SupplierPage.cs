@@ -29,6 +29,10 @@ namespace Vulcanizing_Shop.SupplierFolder
 
             PlaceHolderHelper.AttachPlaceHolder(SearchItemTextBox, "Enter id or name");
 
+            // Context menu
+            GridHelpers.AttachCopyIdContextMenu(tableGrid, "SupplierID");
+
+
         }
 
         private void SupplierPanel_Load(object sender, EventArgs e)
@@ -53,7 +57,17 @@ namespace Vulcanizing_Shop.SupplierFolder
 
         private void EditButton_Click(object sender, EventArgs e)
         {
-            PageLoader.LoadPage(SupplierPanel, new EditItem());
+            PageLoader.LoadPage(SupplierPanel, new EditSupplier());
+        }
+
+        private void copySupplierIDToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+       
+        }
+
+        private void TopPanel_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

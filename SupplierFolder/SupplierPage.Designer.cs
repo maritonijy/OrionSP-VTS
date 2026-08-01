@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             TopPanel = new Panel();
             radioButton2 = new RadioButton();
             EditButton = new Button();
@@ -37,7 +38,10 @@
             SearchButton = new Button();
             RadioButtonASC = new RadioButton();
             SupplierPanel = new Panel();
+            contextMenuStrip1 = new ContextMenuStrip(components);
+            copySupplierIDToolStripMenuItem = new ToolStripMenuItem();
             TopPanel.SuspendLayout();
+            contextMenuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // TopPanel
@@ -54,6 +58,7 @@
             TopPanel.Name = "TopPanel";
             TopPanel.Size = new Size(1470, 114);
             TopPanel.TabIndex = 0;
+            TopPanel.Paint += TopPanel_Paint;
             // 
             // radioButton2
             // 
@@ -145,6 +150,20 @@
             SupplierPanel.TabIndex = 1;
             SupplierPanel.Paint += SupplierPanel_Paint_1;
             // 
+            // contextMenuStrip1
+            // 
+            contextMenuStrip1.ImageScalingSize = new Size(24, 24);
+            contextMenuStrip1.Items.AddRange(new ToolStripItem[] { copySupplierIDToolStripMenuItem });
+            contextMenuStrip1.Name = "contextMenuStrip1";
+            contextMenuStrip1.Size = new Size(150, 36);
+            // 
+            // copySupplierIDToolStripMenuItem
+            // 
+            copySupplierIDToolStripMenuItem.Name = "copySupplierIDToolStripMenuItem";
+            copySupplierIDToolStripMenuItem.Size = new Size(149, 32);
+            copySupplierIDToolStripMenuItem.Text = "Copy ID";
+            copySupplierIDToolStripMenuItem.Click += copySupplierIDToolStripMenuItem_Click;
+            // 
             // SupplierPage
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -156,6 +175,7 @@
             Load += SupplierPanel_Load;
             TopPanel.ResumeLayout(false);
             TopPanel.PerformLayout();
+            contextMenuStrip1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -170,5 +190,7 @@
         private Button SearchButton;
         private RadioButton RadioButtonASC;
         private Panel SupplierPanel;
+        private ContextMenuStrip contextMenuStrip1;
+        private ToolStripMenuItem copySupplierIDToolStripMenuItem;
     }
 }
