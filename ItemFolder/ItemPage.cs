@@ -1,4 +1,5 @@
 ﻿using Microsoft.Data.SqlClient;
+using Microsoft.EntityFrameworkCore.Metadata.Internal;
 using Microsoft.VisualBasic.Devices;
 using System;
 using System.Collections.Generic;
@@ -32,6 +33,7 @@ namespace Vulcanizing_Shop
             ItemPanel.Controls.Clear();
             tableGrid = GridHelper.CreateGrid("Items", "Id ASC");
             ItemPanel.Controls.Add(tableGrid);
+           
 
             //Load all items immediately
 

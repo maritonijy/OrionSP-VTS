@@ -62,10 +62,15 @@ namespace Vulcanizing_Shop.SupplierFolder
 
         private void copySupplierIDToolStripMenuItem_Click(object sender, EventArgs e)
         {
-       
+
         }
 
         private void TopPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void DeleteButton_Click(object sender, EventArgs e)
         {
 
         }

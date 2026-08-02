@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.EntityFrameworkCore.Metadata.Internal;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,6 +18,8 @@ namespace Vulcanizing_Shop.ItemFolder
         public EditItem()
         {
             InitializeComponent();
+
+           
 
             var mappings = new Dictionary<string, System.Windows.Forms.TextBox>
         {

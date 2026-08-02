@@ -28,32 +28,32 @@
         /// </summary>
         private void InitializeComponent()
         {
-            TextUnit = new TextBox();
+            TextContactNumber = new TextBox();
             Unit = new Label();
             label6 = new Label();
             TextBoxID = new TextBox();
             label5 = new Label();
             ClearButton = new Button();
             SaveButton = new Button();
-            TextUnitCost = new TextBox();
+            TextEmail = new TextBox();
             label4 = new Label();
-            TextBrandName = new TextBox();
+            TextContactPerson = new TextBox();
             label3 = new Label();
-            TextCategory = new TextBox();
+            TextLocation = new TextBox();
             label2 = new Label();
-            TextItemName = new TextBox();
+            TextCompanyName = new TextBox();
             label1 = new Label();
             SuspendLayout();
             // 
-            // TextUnit
+            // TextContactNumber
             // 
-            TextUnit.Anchor = AnchorStyles.Top;
-            TextUnit.BackColor = Color.Snow;
-            TextUnit.Location = new Point(606, 473);
-            TextUnit.Margin = new Padding(2);
-            TextUnit.Name = "TextUnit";
-            TextUnit.Size = new Size(302, 31);
-            TextUnit.TabIndex = 39;
+            TextContactNumber.Anchor = AnchorStyles.Top;
+            TextContactNumber.BackColor = Color.Snow;
+            TextContactNumber.Location = new Point(606, 473);
+            TextContactNumber.Margin = new Padding(2);
+            TextContactNumber.Name = "TextContactNumber";
+            TextContactNumber.Size = new Size(302, 31);
+            TextContactNumber.TabIndex = 39;
             // 
             // Unit
             // 
@@ -61,12 +61,12 @@
             Unit.AutoSize = true;
             Unit.BackColor = Color.Transparent;
             Unit.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Unit.Location = new Point(543, 473);
+            Unit.Location = new Point(439, 473);
             Unit.Margin = new Padding(2, 0, 2, 0);
             Unit.Name = "Unit";
-            Unit.Size = new Size(48, 25);
+            Unit.Size = new Size(152, 25);
             Unit.TabIndex = 38;
-            Unit.Text = "Unit";
+            Unit.Text = "Contact Number";
             // 
             // label6
             // 
@@ -91,6 +91,7 @@
             TextBoxID.Name = "TextBoxID";
             TextBoxID.Size = new Size(302, 31);
             TextBoxID.TabIndex = 36;
+            TextBoxID.TextChanged += TextBoxID_TextChanged;
             // 
             // label5
             // 
@@ -127,15 +128,15 @@
             SaveButton.Text = "Save";
             SaveButton.UseVisualStyleBackColor = true;
             // 
-            // TextUnitCost
+            // TextEmail
             // 
-            TextUnitCost.Anchor = AnchorStyles.Top;
-            TextUnitCost.BackColor = Color.Snow;
-            TextUnitCost.Location = new Point(606, 553);
-            TextUnitCost.Margin = new Padding(2);
-            TextUnitCost.Name = "TextUnitCost";
-            TextUnitCost.Size = new Size(302, 31);
-            TextUnitCost.TabIndex = 32;
+            TextEmail.Anchor = AnchorStyles.Top;
+            TextEmail.BackColor = Color.Snow;
+            TextEmail.Location = new Point(606, 553);
+            TextEmail.Margin = new Padding(2);
+            TextEmail.Name = "TextEmail";
+            TextEmail.Size = new Size(302, 31);
+            TextEmail.TabIndex = 32;
             // 
             // label4
             // 
@@ -143,22 +144,22 @@
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(501, 553);
+            label4.Location = new Point(528, 553);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(90, 25);
+            label4.Size = new Size(58, 25);
             label4.TabIndex = 31;
-            label4.Text = "Unit Cost";
+            label4.Text = "Email";
             // 
-            // TextBrandName
+            // TextContactPerson
             // 
-            TextBrandName.Anchor = AnchorStyles.Top;
-            TextBrandName.BackColor = Color.Snow;
-            TextBrandName.Location = new Point(606, 398);
-            TextBrandName.Margin = new Padding(2);
-            TextBrandName.Name = "TextBrandName";
-            TextBrandName.Size = new Size(302, 31);
-            TextBrandName.TabIndex = 30;
+            TextContactPerson.Anchor = AnchorStyles.Top;
+            TextContactPerson.BackColor = Color.Snow;
+            TextContactPerson.Location = new Point(606, 398);
+            TextContactPerson.Margin = new Padding(2);
+            TextContactPerson.Name = "TextContactPerson";
+            TextContactPerson.Size = new Size(302, 31);
+            TextContactPerson.TabIndex = 30;
             // 
             // label3
             // 
@@ -166,22 +167,22 @@
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(478, 401);
+            label3.Location = new Point(444, 398);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(113, 25);
+            label3.Size = new Size(140, 25);
             label3.TabIndex = 29;
-            label3.Text = "BrandName";
+            label3.Text = "Contact Person";
             // 
-            // TextCategory
+            // TextLocation
             // 
-            TextCategory.Anchor = AnchorStyles.Top;
-            TextCategory.BackColor = Color.Snow;
-            TextCategory.Location = new Point(606, 326);
-            TextCategory.Margin = new Padding(2);
-            TextCategory.Name = "TextCategory";
-            TextCategory.Size = new Size(302, 31);
-            TextCategory.TabIndex = 28;
+            TextLocation.Anchor = AnchorStyles.Top;
+            TextLocation.BackColor = Color.Snow;
+            TextLocation.Location = new Point(606, 326);
+            TextLocation.Margin = new Padding(2);
+            TextLocation.Name = "TextLocation";
+            TextLocation.Size = new Size(302, 31);
+            TextLocation.TabIndex = 28;
             // 
             // label2
             // 
@@ -192,19 +193,19 @@
             label2.Location = new Point(501, 328);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(90, 25);
+            label2.Size = new Size(85, 25);
             label2.TabIndex = 27;
-            label2.Text = "Category";
+            label2.Text = "Location";
             // 
-            // TextItemName
+            // TextCompanyName
             // 
-            TextItemName.Anchor = AnchorStyles.Top;
-            TextItemName.BackColor = Color.Snow;
-            TextItemName.Location = new Point(606, 250);
-            TextItemName.Margin = new Padding(2);
-            TextItemName.Name = "TextItemName";
-            TextItemName.Size = new Size(302, 31);
-            TextItemName.TabIndex = 26;
+            TextCompanyName.Anchor = AnchorStyles.Top;
+            TextCompanyName.BackColor = Color.Snow;
+            TextCompanyName.Location = new Point(606, 250);
+            TextCompanyName.Margin = new Padding(2);
+            TextCompanyName.Name = "TextCompanyName";
+            TextCompanyName.Size = new Size(302, 31);
+            TextCompanyName.TabIndex = 26;
             // 
             // label1
             // 
@@ -212,31 +213,31 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(485, 250);
+            label1.Location = new Point(444, 250);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(106, 25);
+            label1.Size = new Size(147, 25);
             label1.TabIndex = 25;
-            label1.Text = "Item Name";
+            label1.Text = "Company Name";
             // 
             // EditSupplier
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(TextUnit);
+            Controls.Add(TextContactNumber);
             Controls.Add(Unit);
             Controls.Add(label6);
             Controls.Add(TextBoxID);
             Controls.Add(label5);
             Controls.Add(ClearButton);
             Controls.Add(SaveButton);
-            Controls.Add(TextUnitCost);
+            Controls.Add(TextEmail);
             Controls.Add(label4);
-            Controls.Add(TextBrandName);
+            Controls.Add(TextContactPerson);
             Controls.Add(label3);
-            Controls.Add(TextCategory);
+            Controls.Add(TextLocation);
             Controls.Add(label2);
-            Controls.Add(TextItemName);
+            Controls.Add(TextCompanyName);
             Controls.Add(label1);
             Name = "EditSupplier";
             Size = new Size(1359, 717);
@@ -247,20 +248,20 @@
 
         #endregion
 
-        private TextBox TextUnit;
+        private TextBox TextContactNumber;
         private Label Unit;
         private Label label6;
         private TextBox TextBoxID;
         private Label label5;
         private Button ClearButton;
         private Button SaveButton;
-        private TextBox TextUnitCost;
+        private TextBox TextEmail;
         private Label label4;
-        private TextBox TextBrandName;
+        private TextBox TextContactPerson;
         private Label label3;
-        private TextBox TextCategory;
+        private TextBox TextLocation;
         private Label label2;
-        private TextBox TextItemName;
+        private TextBox TextCompanyName;
         private Label label1;
     }
 }

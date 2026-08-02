@@ -45,7 +45,7 @@ namespace Vulcanizing_Shop.RootFolder
             using (SqlConnection conn = new SqlConnection(DbConfig.connectionString))
             {
                 conn.Open();
-                string query = "SELECT * FROM Items WHERE Id = @Id";
+                string query = $"SELECT * FROM {tableName} WHERE {idColumn} = @Id";
                 SqlDataAdapter da = new SqlDataAdapter(query, conn);
                 da.SelectCommand.Parameters.AddWithValue("@Id", id);
 
