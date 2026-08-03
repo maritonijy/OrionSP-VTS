@@ -72,7 +72,7 @@ namespace Vulcanizing_Shop.SupplierFolder
 
         private void DeleteButton_Click(object sender, EventArgs e)
         {
-
+            PageLoader.LoadPage(SupplierPanel, new DeleteSupplier());
         }
     }
 }
