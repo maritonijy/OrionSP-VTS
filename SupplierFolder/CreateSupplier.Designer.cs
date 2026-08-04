@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CreateSupplier));
             TextContactNumber = new TextBox();
             label5 = new Label();
             label6 = new Label();
@@ -47,10 +48,10 @@
             // 
             TextContactNumber.Anchor = AnchorStyles.Top;
             TextContactNumber.BackColor = Color.Snow;
-            TextContactNumber.Location = new Point(613, 440);
+            TextContactNumber.Location = new Point(490, 352);
             TextContactNumber.Margin = new Padding(2);
             TextContactNumber.Name = "TextContactNumber";
-            TextContactNumber.Size = new Size(302, 31);
+            TextContactNumber.Size = new Size(242, 27);
             TextContactNumber.TabIndex = 38;
             // 
             // label5
@@ -59,10 +60,10 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(441, 440);
+            label5.Location = new Point(353, 355);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(152, 25);
+            label5.Size = new Size(125, 20);
             label5.TabIndex = 37;
             label5.Text = "Contact Number";
             // 
@@ -73,20 +74,20 @@
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Segoe UI", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.DarkRed;
-            label6.Location = new Point(485, 108);
+            label6.Location = new Point(388, 86);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(459, 61);
+            label6.Size = new Size(378, 50);
             label6.TabIndex = 36;
             label6.Text = "ADD NEW SUPPLIER";
             // 
             // ClearButton
             // 
             ClearButton.Anchor = AnchorStyles.Top;
-            ClearButton.Location = new Point(809, 633);
+            ClearButton.Location = new Point(647, 506);
             ClearButton.Margin = new Padding(2);
             ClearButton.Name = "ClearButton";
-            ClearButton.Size = new Size(106, 37);
+            ClearButton.Size = new Size(85, 30);
             ClearButton.TabIndex = 35;
             ClearButton.Text = "Clear";
             ClearButton.UseVisualStyleBackColor = true;
@@ -94,10 +95,10 @@
             // SaveButton
             // 
             SaveButton.Anchor = AnchorStyles.Top;
-            SaveButton.Location = new Point(613, 633);
+            SaveButton.Location = new Point(490, 506);
             SaveButton.Margin = new Padding(2);
             SaveButton.Name = "SaveButton";
-            SaveButton.Size = new Size(106, 37);
+            SaveButton.Size = new Size(85, 30);
             SaveButton.TabIndex = 34;
             SaveButton.Text = "Save";
             SaveButton.UseVisualStyleBackColor = true;
@@ -107,10 +108,10 @@
             // 
             TextEmail.Anchor = AnchorStyles.Top;
             TextEmail.BackColor = Color.Snow;
-            TextEmail.Location = new Point(613, 520);
+            TextEmail.Location = new Point(490, 416);
             TextEmail.Margin = new Padding(2);
             TextEmail.Name = "TextEmail";
-            TextEmail.Size = new Size(302, 31);
+            TextEmail.Size = new Size(242, 27);
             TextEmail.TabIndex = 33;
             // 
             // label4
@@ -119,10 +120,10 @@
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(503, 520);
+            label4.Location = new Point(424, 423);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(58, 25);
+            label4.Size = new Size(47, 20);
             label4.TabIndex = 32;
             label4.Text = "Email";
             // 
@@ -130,10 +131,10 @@
             // 
             TextContactPerson.Anchor = AnchorStyles.Top;
             TextContactPerson.BackColor = Color.Snow;
-            TextContactPerson.Location = new Point(613, 362);
+            TextContactPerson.Location = new Point(490, 290);
             TextContactPerson.Margin = new Padding(2);
             TextContactPerson.Name = "TextContactPerson";
-            TextContactPerson.Size = new Size(302, 31);
+            TextContactPerson.Size = new Size(242, 27);
             TextContactPerson.TabIndex = 31;
             // 
             // ContactPerson
@@ -142,10 +143,10 @@
             ContactPerson.AutoSize = true;
             ContactPerson.BackColor = Color.Transparent;
             ContactPerson.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            ContactPerson.Location = new Point(453, 362);
+            ContactPerson.Location = new Point(363, 293);
             ContactPerson.Margin = new Padding(2, 0, 2, 0);
             ContactPerson.Name = "ContactPerson";
-            ContactPerson.Size = new Size(140, 25);
+            ContactPerson.Size = new Size(115, 20);
             ContactPerson.TabIndex = 30;
             ContactPerson.Text = "Contact Person";
             // 
@@ -153,10 +154,10 @@
             // 
             TextLocation.Anchor = AnchorStyles.Top;
             TextLocation.BackColor = Color.Snow;
-            TextLocation.Location = new Point(613, 290);
+            TextLocation.Location = new Point(490, 232);
             TextLocation.Margin = new Padding(2);
             TextLocation.Name = "TextLocation";
-            TextLocation.Size = new Size(302, 31);
+            TextLocation.Size = new Size(242, 27);
             TextLocation.TabIndex = 29;
             // 
             // label2
@@ -165,10 +166,10 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(503, 290);
+            label2.Location = new Point(405, 235);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(85, 25);
+            label2.Size = new Size(69, 20);
             label2.TabIndex = 28;
             label2.Text = "Location";
             // 
@@ -176,10 +177,10 @@
             // 
             TextCompanyName.Anchor = AnchorStyles.Top;
             TextCompanyName.BackColor = Color.Snow;
-            TextCompanyName.Location = new Point(613, 214);
+            TextCompanyName.Location = new Point(490, 171);
             TextCompanyName.Margin = new Padding(2);
             TextCompanyName.Name = "TextCompanyName";
-            TextCompanyName.Size = new Size(302, 31);
+            TextCompanyName.Size = new Size(242, 27);
             TextCompanyName.TabIndex = 27;
             // 
             // label1
@@ -188,17 +189,18 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(441, 214);
+            label1.Location = new Point(353, 174);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(147, 25);
+            label1.Size = new Size(121, 20);
             label1.TabIndex = 26;
             label1.Text = "Company Name";
             // 
             // CreateSupplier
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
-            AutoScaleMode = AutoScaleMode.Font;
+            AutoScaleMode = AutoScaleMode.None;
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackgroundImageLayout = ImageLayout.None;
             Controls.Add(TextContactNumber);
             Controls.Add(label5);
             Controls.Add(label6);
@@ -212,8 +214,10 @@
             Controls.Add(label2);
             Controls.Add(TextCompanyName);
             Controls.Add(label1);
+            DoubleBuffered = true;
+            Margin = new Padding(2);
             Name = "CreateSupplier";
-            Size = new Size(1328, 736);
+            Size = new Size(1062, 589);
             Load += CreateSupplier_Load;
             ResumeLayout(false);
             PerformLayout();
