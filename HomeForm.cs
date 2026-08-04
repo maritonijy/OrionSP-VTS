@@ -7,8 +7,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Vulcanizing_Shop.Employee;
 using Vulcanizing_Shop.RootFolder;
 using Vulcanizing_Shop.SupplierFolder;
+
 
 namespace Vulcanizing_Shop
 {
@@ -201,6 +203,26 @@ namespace Vulcanizing_Shop
             // Highlight the new active button
             activeButton = (Button)sender;
             activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button13_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click_1(object sender, EventArgs e)
+        {
+            PageLoader.LoadPage(MainPanel, new EmployeePage());
+
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+
+
         }
     }
 }
