@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Vulcanizing_Shop.RootFolder;
 
 namespace Vulcanizing_Shop.Employee
 {
@@ -41,7 +42,7 @@ namespace Vulcanizing_Shop.Employee
 
 
             // Insert into database
-            string connString = "Server=.;Database=VulcanizingShopDB;Integrated Security=True;TrustServerCertificate=True;";
+            string connString = DbConfig.connectionString;
             using (var conn = new SqlConnection(connString))
             using (var cmd = new SqlCommand("INSERT INTO Employees (EmployeeID, Name, FirstName, LastName, Picture) VALUES (@EmployeeID, @Name, @FirstName, @LastName, @Picture)", conn))
             {

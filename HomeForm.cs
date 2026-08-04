@@ -224,7 +224,9 @@ namespace Vulcanizing_Shop
 
         }
 
-        private void Logout_btn_Click(object sender, EventArgs e)
+     
+
+        private void Logout_btn_Click_1(object sender, EventArgs e)
         {
             if (MessageBox.Show("Are you sure you want to logout?",
                 "Logout",
@@ -233,7 +235,6 @@ namespace Vulcanizing_Shop
             {
                 this.Close();
             }
-
         }
     }
 }

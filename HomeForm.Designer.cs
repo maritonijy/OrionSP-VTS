@@ -100,13 +100,14 @@
             Logout_btn.Cursor = Cursors.Hand;
             Logout_btn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Logout_btn.ForeColor = SystemColors.ActiveCaptionText;
-            Logout_btn.Location = new Point(26, 991);
+            Logout_btn.Location = new Point(26, 961);
             Logout_btn.Margin = new Padding(2);
             Logout_btn.Name = "Logout_btn";
             Logout_btn.Size = new Size(202, 37);
             Logout_btn.TabIndex = 15;
             Logout_btn.Text = "Logout";
             Logout_btn.UseVisualStyleBackColor = false;
+            Logout_btn.Click += Logout_btn_Click_1;
             // 
             // button13
             // 
@@ -114,7 +115,7 @@
             button13.Cursor = Cursors.Hand;
             button13.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button13.ForeColor = SystemColors.ActiveCaptionText;
-            button13.Location = new Point(26, 172);
+            button13.Location = new Point(26, 144);
             button13.Margin = new Padding(2);
             button13.Name = "button13";
             button13.Size = new Size(202, 46);
@@ -129,7 +130,7 @@
             button12.Cursor = Cursors.Hand;
             button12.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button12.ForeColor = SystemColors.ActiveCaptionText;
-            button12.Location = new Point(26, 859);
+            button12.Location = new Point(26, 831);
             button12.Margin = new Padding(2);
             button12.Name = "button12";
             button12.Size = new Size(202, 46);
@@ -143,7 +144,7 @@
             button11.Cursor = Cursors.Hand;
             button11.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button11.ForeColor = SystemColors.ActiveCaptionText;
-            button11.Location = new Point(26, 241);
+            button11.Location = new Point(26, 213);
             button11.Margin = new Padding(2);
             button11.Name = "button11";
             button11.Size = new Size(202, 46);
@@ -157,7 +158,7 @@
             button10.Cursor = Cursors.Hand;
             button10.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button10.ForeColor = SystemColors.ActiveCaptionText;
-            button10.Location = new Point(26, 793);
+            button10.Location = new Point(26, 765);
             button10.Margin = new Padding(2);
             button10.Name = "button10";
             button10.Size = new Size(202, 46);
@@ -171,7 +172,7 @@
             button8.Cursor = Cursors.Hand;
             button8.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button8.ForeColor = SystemColors.ActiveCaptionText;
-            button8.Location = new Point(26, 925);
+            button8.Location = new Point(26, 897);
             button8.Margin = new Padding(2);
             button8.Name = "button8";
             button8.Size = new Size(202, 46);
@@ -185,7 +186,7 @@
             SupplierButton.Cursor = Cursors.Hand;
             SupplierButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             SupplierButton.ForeColor = SystemColors.ActiveCaptionText;
-            SupplierButton.Location = new Point(26, 727);
+            SupplierButton.Location = new Point(26, 699);
             SupplierButton.Margin = new Padding(2);
             SupplierButton.Name = "SupplierButton";
             SupplierButton.Size = new Size(202, 46);
@@ -200,7 +201,7 @@
             button6.Cursor = Cursors.Hand;
             button6.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button6.ForeColor = SystemColors.ActiveCaptionText;
-            button6.Location = new Point(26, 661);
+            button6.Location = new Point(26, 633);
             button6.Margin = new Padding(2);
             button6.Name = "button6";
             button6.Size = new Size(202, 46);
@@ -214,7 +215,7 @@
             button5.Cursor = Cursors.Hand;
             button5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button5.ForeColor = SystemColors.ActiveCaptionText;
-            button5.Location = new Point(26, 519);
+            button5.Location = new Point(26, 491);
             button5.Margin = new Padding(2);
             button5.Name = "button5";
             button5.Size = new Size(202, 46);
@@ -228,7 +229,7 @@
             button4.Cursor = Cursors.Hand;
             button4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button4.ForeColor = SystemColors.ActiveCaptionText;
-            button4.Location = new Point(26, 310);
+            button4.Location = new Point(26, 282);
             button4.Margin = new Padding(2);
             button4.Name = "button4";
             button4.Size = new Size(202, 46);
@@ -242,7 +243,7 @@
             button3.Cursor = Cursors.Hand;
             button3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button3.ForeColor = SystemColors.ActiveCaptionText;
-            button3.Location = new Point(26, 448);
+            button3.Location = new Point(26, 420);
             button3.Margin = new Padding(2);
             button3.Name = "button3";
             button3.Size = new Size(202, 46);
@@ -257,7 +258,7 @@
             button2.Cursor = Cursors.Hand;
             button2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button2.ForeColor = SystemColors.ActiveCaptionText;
-            button2.Location = new Point(26, 590);
+            button2.Location = new Point(26, 562);
             button2.Margin = new Padding(2);
             button2.Name = "button2";
             button2.Size = new Size(202, 46);
@@ -312,7 +313,7 @@
             ItemButton.Cursor = Cursors.Hand;
             ItemButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             ItemButton.ForeColor = SystemColors.ActiveCaptionText;
-            ItemButton.Location = new Point(26, 379);
+            ItemButton.Location = new Point(26, 351);
             ItemButton.Margin = new Padding(2);
             ItemButton.Name = "ItemButton";
             ItemButton.Size = new Size(202, 46);
@@ -328,7 +329,7 @@
             panel5.Location = new Point(254, 0);
             panel5.Margin = new Padding(2);
             panel5.Name = "panel5";
-            panel5.Size = new Size(1203, 1050);
+            panel5.Size = new Size(1202, 1050);
             panel5.TabIndex = 1;
             panel5.Paint += panel5_Paint;
             // 
@@ -343,7 +344,7 @@
             MainPanel.Location = new Point(0, 0);
             MainPanel.Margin = new Padding(2);
             MainPanel.Name = "MainPanel";
-            MainPanel.Size = new Size(1203, 1050);
+            MainPanel.Size = new Size(1202, 1050);
             MainPanel.TabIndex = 2;
             MainPanel.Paint += MainPanel_Paint;
             // 
@@ -351,7 +352,7 @@
             // 
             DataGridViewSummarize.BackgroundColor = SystemColors.ButtonHighlight;
             DataGridViewSummarize.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DataGridViewSummarize.Location = new Point(192, 181);
+            DataGridViewSummarize.Location = new Point(111, 114);
             DataGridViewSummarize.Margin = new Padding(2);
             DataGridViewSummarize.Name = "DataGridViewSummarize";
             DataGridViewSummarize.RowHeadersWidth = 62;
@@ -365,7 +366,7 @@
             flowLayoutPanel6.Location = new Point(58, 970);
             flowLayoutPanel6.Margin = new Padding(2);
             flowLayoutPanel6.Name = "flowLayoutPanel6";
-            flowLayoutPanel6.Size = new Size(1084, 80);
+            flowLayoutPanel6.Size = new Size(1083, 80);
             flowLayoutPanel6.TabIndex = 3;
             // 
             // flowLayoutPanel5
@@ -374,7 +375,7 @@
             flowLayoutPanel5.Location = new Point(58, 0);
             flowLayoutPanel5.Margin = new Padding(2);
             flowLayoutPanel5.Name = "flowLayoutPanel5";
-            flowLayoutPanel5.Size = new Size(1084, 70);
+            flowLayoutPanel5.Size = new Size(1083, 70);
             flowLayoutPanel5.TabIndex = 2;
             // 
             // flowLayoutPanel4
@@ -391,7 +392,7 @@
             flowLayoutPanel1.Controls.Add(flowLayoutPanel2);
             flowLayoutPanel1.Controls.Add(flowLayoutPanel3);
             flowLayoutPanel1.Dock = DockStyle.Right;
-            flowLayoutPanel1.Location = new Point(1142, 0);
+            flowLayoutPanel1.Location = new Point(1141, 0);
             flowLayoutPanel1.Margin = new Padding(2);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
             flowLayoutPanel1.Size = new Size(61, 1050);
@@ -419,7 +420,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1457, 1050);
+            ClientSize = new Size(1456, 1050);
             Controls.Add(panel5);
             Controls.Add(panel1);
             Margin = new Padding(2);
