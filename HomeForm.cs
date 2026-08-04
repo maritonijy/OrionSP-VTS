@@ -205,7 +205,6 @@ namespace Vulcanizing_Shop
             activeButton.BackColor = Color.LightBlue;
         }
 
-<<<<<<< HEAD
         private void button13_Click_1(object sender, EventArgs e)
         {
 
@@ -223,12 +222,8 @@ namespace Vulcanizing_Shop
             activeButton = (Button)sender;
             activeButton.BackColor = Color.LightBlue;
 
-
-=======
-        private void button1_Click(object sender, EventArgs e)
-        {
-
         }
+
         private void Logout_btn_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show("Are you sure you want to logout?",
@@ -238,7 +233,7 @@ namespace Vulcanizing_Shop
             {
                 this.Close();
             }
->>>>>>> 8db73a431c30ef8dca7a9ccdd6da0383b1ac9c72
+
         }
     }
 }

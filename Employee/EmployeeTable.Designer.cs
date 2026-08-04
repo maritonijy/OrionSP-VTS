@@ -29,10 +29,8 @@
         private void InitializeComponent()
         {
             radioButton2 = new RadioButton();
-            DeleteButton = new Button();
             SearchItemTextBox = new TextBox();
             RadioButtonASC = new RadioButton();
-            EditButton = new Button();
             SearchButton = new Button();
             CreateButton = new Button();
             panel1 = new Panel();
@@ -52,19 +50,6 @@
             radioButton2.TabStop = true;
             radioButton2.Text = "DESC";
             radioButton2.UseVisualStyleBackColor = true;
-            // 
-            // DeleteButton
-            // 
-            DeleteButton.BackColor = Color.Maroon;
-            DeleteButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            DeleteButton.ForeColor = SystemColors.ControlLightLight;
-            DeleteButton.Location = new Point(494, 19);
-            DeleteButton.Margin = new Padding(2);
-            DeleteButton.Name = "DeleteButton";
-            DeleteButton.Size = new Size(146, 52);
-            DeleteButton.TabIndex = 9;
-            DeleteButton.Text = "Delete";
-            DeleteButton.UseVisualStyleBackColor = false;
             // 
             // SearchItemTextBox
             // 
@@ -89,19 +74,6 @@
             RadioButtonASC.Text = "ASC";
             RadioButtonASC.UseVisualStyleBackColor = true;
             // 
-            // EditButton
-            // 
-            EditButton.BackColor = Color.Maroon;
-            EditButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            EditButton.ForeColor = SystemColors.ControlLightLight;
-            EditButton.Location = new Point(268, 19);
-            EditButton.Margin = new Padding(2);
-            EditButton.Name = "EditButton";
-            EditButton.Size = new Size(146, 52);
-            EditButton.TabIndex = 8;
-            EditButton.Text = "Edit";
-            EditButton.UseVisualStyleBackColor = false;
-            // 
             // SearchButton
             // 
             SearchButton.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
@@ -118,7 +90,7 @@
             CreateButton.BackColor = Color.Maroon;
             CreateButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             CreateButton.ForeColor = SystemColors.ControlLightLight;
-            CreateButton.Location = new Point(42, 19);
+            CreateButton.Location = new Point(94, 19);
             CreateButton.Margin = new Padding(2);
             CreateButton.Name = "CreateButton";
             CreateButton.Size = new Size(146, 52);
@@ -129,12 +101,10 @@
             // 
             // panel1
             // 
-            panel1.Controls.Add(DeleteButton);
             panel1.Controls.Add(radioButton2);
             panel1.Controls.Add(CreateButton);
             panel1.Controls.Add(SearchButton);
             panel1.Controls.Add(SearchItemTextBox);
-            panel1.Controls.Add(EditButton);
             panel1.Controls.Add(RadioButtonASC);
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
@@ -167,10 +137,8 @@
         #endregion
 
         private RadioButton radioButton2;
-        private Button DeleteButton;
         private TextBox SearchItemTextBox;
         private RadioButton RadioButtonASC;
-        private Button EditButton;
         private Button SearchButton;
         private Button CreateButton;
         private Panel panel1;
