@@ -50,7 +50,7 @@
             // 
             TextContactNumber.Anchor = AnchorStyles.Top;
             TextContactNumber.BackColor = Color.Snow;
-            TextContactNumber.Location = new Point(679, 480);
+            TextContactNumber.Location = new Point(679, 483);
             TextContactNumber.Margin = new Padding(2);
             TextContactNumber.Name = "TextContactNumber";
             TextContactNumber.Size = new Size(242, 27);
@@ -62,12 +62,12 @@
             Unit.AutoSize = true;
             Unit.BackColor = Color.Transparent;
             Unit.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Unit.Location = new Point(545, 480);
+            Unit.Location = new Point(537, 486);
             Unit.Margin = new Padding(2, 0, 2, 0);
             Unit.Name = "Unit";
-            Unit.Size = new Size(125, 20);
+            Unit.Size = new Size(130, 20);
             Unit.TabIndex = 53;
-            Unit.Text = "Contact Number";
+            Unit.Text = "Contact Number:";
             // 
             // label6
             // 
@@ -100,12 +100,12 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(576, 243);
+            label5.Location = new Point(597, 246);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(93, 20);
+            label5.Size = new Size(70, 20);
             label5.TabIndex = 50;
-            label5.Text = "Enter the ID";
+            label5.Text = "Enter ID:";
             // 
             // ClearButton
             // 
@@ -133,7 +133,7 @@
             // 
             TextEmail.Anchor = AnchorStyles.Top;
             TextEmail.BackColor = Color.Snow;
-            TextEmail.Location = new Point(679, 544);
+            TextEmail.Location = new Point(679, 543);
             TextEmail.Margin = new Padding(2);
             TextEmail.Name = "TextEmail";
             TextEmail.Size = new Size(242, 27);
@@ -145,18 +145,18 @@
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(616, 544);
+            label4.Location = new Point(616, 546);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(47, 20);
+            label4.Size = new Size(51, 20);
             label4.TabIndex = 46;
-            label4.Text = "Email";
+            label4.Text = "Email:";
             // 
             // TextContactPerson
             // 
             TextContactPerson.Anchor = AnchorStyles.Top;
             TextContactPerson.BackColor = Color.Snow;
-            TextContactPerson.Location = new Point(679, 420);
+            TextContactPerson.Location = new Point(679, 423);
             TextContactPerson.Margin = new Padding(2);
             TextContactPerson.Name = "TextContactPerson";
             TextContactPerson.Size = new Size(242, 27);
@@ -168,18 +168,18 @@
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(549, 420);
+            label3.Location = new Point(548, 426);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(115, 20);
+            label3.Size = new Size(119, 20);
             label3.TabIndex = 44;
-            label3.Text = "Contact Person";
+            label3.Text = "Contact Person:";
             // 
             // TextLocation
             // 
             TextLocation.Anchor = AnchorStyles.Top;
             TextLocation.BackColor = Color.Snow;
-            TextLocation.Location = new Point(679, 362);
+            TextLocation.Location = new Point(679, 363);
             TextLocation.Margin = new Padding(2);
             TextLocation.Name = "TextLocation";
             TextLocation.Size = new Size(242, 27);
@@ -191,18 +191,18 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(595, 364);
+            label2.Location = new Point(594, 366);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(69, 20);
+            label2.Size = new Size(73, 20);
             label2.TabIndex = 42;
-            label2.Text = "Location";
+            label2.Text = "Location:";
             // 
             // TextCompanyName
             // 
             TextCompanyName.Anchor = AnchorStyles.Top;
             TextCompanyName.BackColor = Color.Snow;
-            TextCompanyName.Location = new Point(679, 302);
+            TextCompanyName.Location = new Point(679, 303);
             TextCompanyName.Margin = new Padding(2);
             TextCompanyName.Name = "TextCompanyName";
             TextCompanyName.Size = new Size(242, 27);
@@ -214,12 +214,12 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(549, 302);
+            label1.Location = new Point(542, 306);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(121, 20);
+            label1.Size = new Size(125, 20);
             label1.TabIndex = 40;
-            label1.Text = "Company Name";
+            label1.Text = "Company Name:";
             // 
             // DeleteSupplier
             // 
