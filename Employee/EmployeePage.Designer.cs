@@ -72,12 +72,15 @@
             // 
             // button1
             // 
+            button1.BackColor = Color.Maroon;
+            button1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.ForeColor = SystemColors.ButtonHighlight;
             button1.Location = new Point(49, 17);
             button1.Name = "button1";
             button1.Size = new Size(135, 47);
             button1.TabIndex = 25;
             button1.Text = "Table";
-            button1.UseVisualStyleBackColor = true;
+            button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
             // BottomPanel

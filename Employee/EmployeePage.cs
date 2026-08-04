@@ -28,9 +28,10 @@ namespace Vulcanizing_Shop.Employee
             textBoxName4.ReadOnly = true;
             textBoxEmpID5.ReadOnly = true;
             textBoxName5.ReadOnly = true;
-            
 
-            string connString = "Server=.;Database=VulcanizingShopDB;Integrated Security=True;TrustServerCertificate=True;";
+
+            string connString = DbConfig.connectionString;
+
             using (var conn = new SqlConnection(connString))
             using (var cmd = new SqlCommand("SELECT TOP 6 EmployeeID, Name, Picture FROM Employees ORDER BY EmployeeID", conn))
             {
