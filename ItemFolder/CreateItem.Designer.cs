@@ -53,7 +53,7 @@
             label1.Location = new Point(727, 170);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(106, 25);
+            label1.Size = new Size(88, 20);
             label1.TabIndex = 0;
             label1.Text = "Item Name";
             // 
@@ -64,7 +64,7 @@
             TextItemName.Location = new Point(848, 170);
             TextItemName.Margin = new Padding(2);
             TextItemName.Name = "TextItemName";
-            TextItemName.Size = new Size(302, 31);
+            TextItemName.Size = new Size(302, 27);
             TextItemName.TabIndex = 1;
             // 
             // TextCategory
@@ -74,7 +74,7 @@
             TextCategory.Location = new Point(848, 246);
             TextCategory.Margin = new Padding(2);
             TextCategory.Name = "TextCategory";
-            TextCategory.Size = new Size(302, 31);
+            TextCategory.Size = new Size(302, 27);
             TextCategory.TabIndex = 3;
             // 
             // label2
@@ -86,7 +86,7 @@
             label2.Location = new Point(743, 246);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(90, 25);
+            label2.Size = new Size(73, 20);
             label2.TabIndex = 2;
             label2.Text = "Category";
             // 
@@ -97,7 +97,7 @@
             TextBrandName.Location = new Point(848, 318);
             TextBrandName.Margin = new Padding(2);
             TextBrandName.Name = "TextBrandName";
-            TextBrandName.Size = new Size(302, 31);
+            TextBrandName.Size = new Size(302, 27);
             TextBrandName.TabIndex = 5;
             // 
             // label3
@@ -109,7 +109,7 @@
             label3.Location = new Point(720, 318);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(113, 25);
+            label3.Size = new Size(93, 20);
             label3.TabIndex = 4;
             label3.Text = "BrandName";
             // 
@@ -120,7 +120,7 @@
             TextUnitCost.Location = new Point(848, 476);
             TextUnitCost.Margin = new Padding(2);
             TextUnitCost.Name = "TextUnitCost";
-            TextUnitCost.Size = new Size(302, 31);
+            TextUnitCost.Size = new Size(302, 27);
             TextUnitCost.TabIndex = 7;
             TextUnitCost.TextChanged += TextUnitCost_TextChanged;
             // 
@@ -133,7 +133,7 @@
             label4.Location = new Point(743, 476);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(90, 25);
+            label4.Size = new Size(74, 20);
             label4.TabIndex = 6;
             label4.Text = "Unit Cost";
             // 
@@ -171,7 +171,7 @@
             label6.Location = new Point(827, 84);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(362, 61);
+            label6.Size = new Size(298, 50);
             label6.TabIndex = 23;
             label6.Text = "ADD NEW ITEM";
             // 
@@ -182,7 +182,7 @@
             TextUnit.Location = new Point(848, 396);
             TextUnit.Margin = new Padding(2);
             TextUnit.Name = "TextUnit";
-            TextUnit.Size = new Size(302, 31);
+            TextUnit.Size = new Size(302, 27);
             TextUnit.TabIndex = 25;
             TextUnit.TextChanged += TextUnit_TextChanged;
             // 
@@ -195,7 +195,7 @@
             label5.Location = new Point(785, 396);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(48, 25);
+            label5.Size = new Size(39, 20);
             label5.TabIndex = 24;
             label5.Text = "Unit";
             // 
@@ -204,7 +204,7 @@
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.LightGray;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
-            BackgroundImageLayout = ImageLayout.Zoom;
+            BackgroundImageLayout = ImageLayout.None;
             Controls.Add(TextUnit);
             Controls.Add(label5);
             Controls.Add(label6);

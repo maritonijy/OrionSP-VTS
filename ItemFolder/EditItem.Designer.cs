@@ -77,7 +77,7 @@
             TextUnitCost.Location = new Point(847, 565);
             TextUnitCost.Margin = new Padding(2);
             TextUnitCost.Name = "TextUnitCost";
-            TextUnitCost.Size = new Size(302, 31);
+            TextUnitCost.Size = new Size(302, 27);
             TextUnitCost.TabIndex = 17;
             // 
             // label4
@@ -89,7 +89,7 @@
             label4.Location = new Point(742, 565);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(90, 25);
+            label4.Size = new Size(74, 20);
             label4.TabIndex = 16;
             label4.Text = "Unit Cost";
             // 
@@ -100,7 +100,7 @@
             TextBrandName.Location = new Point(847, 410);
             TextBrandName.Margin = new Padding(2);
             TextBrandName.Name = "TextBrandName";
-            TextBrandName.Size = new Size(302, 31);
+            TextBrandName.Size = new Size(302, 27);
             TextBrandName.TabIndex = 15;
             // 
             // label3
@@ -112,7 +112,7 @@
             label3.Location = new Point(719, 413);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(113, 25);
+            label3.Size = new Size(93, 20);
             label3.TabIndex = 14;
             label3.Text = "BrandName";
             // 
@@ -123,7 +123,7 @@
             TextCategory.Location = new Point(847, 338);
             TextCategory.Margin = new Padding(2);
             TextCategory.Name = "TextCategory";
-            TextCategory.Size = new Size(302, 31);
+            TextCategory.Size = new Size(302, 27);
             TextCategory.TabIndex = 13;
             // 
             // label2
@@ -135,7 +135,7 @@
             label2.Location = new Point(742, 340);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(90, 25);
+            label2.Size = new Size(73, 20);
             label2.TabIndex = 12;
             label2.Text = "Category";
             // 
@@ -146,7 +146,7 @@
             TextItemName.Location = new Point(847, 262);
             TextItemName.Margin = new Padding(2);
             TextItemName.Name = "TextItemName";
-            TextItemName.Size = new Size(302, 31);
+            TextItemName.Size = new Size(302, 27);
             TextItemName.TabIndex = 11;
             // 
             // label1
@@ -158,7 +158,7 @@
             label1.Location = new Point(726, 262);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(106, 25);
+            label1.Size = new Size(88, 20);
             label1.TabIndex = 10;
             label1.Text = "Item Name";
             // 
@@ -171,7 +171,7 @@
             label5.Location = new Point(718, 189);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(114, 25);
+            label5.Size = new Size(93, 20);
             label5.TabIndex = 20;
             label5.Text = "Enter the ID";
             // 
@@ -182,7 +182,7 @@
             TextBoxID.Location = new Point(847, 189);
             TextBoxID.Margin = new Padding(2);
             TextBoxID.Name = "TextBoxID";
-            TextBoxID.Size = new Size(302, 31);
+            TextBoxID.Size = new Size(302, 27);
             TextBoxID.TabIndex = 21;
             TextBoxID.TextChanged += TextBoxID_TextChanged;
             // 
@@ -196,7 +196,7 @@
             label6.Location = new Point(730, 87);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(534, 60);
+            label6.Size = new Size(453, 50);
             label6.TabIndex = 22;
             label6.Text = "EDIT ITEM DESCRIPTION";
             // 
@@ -207,7 +207,7 @@
             TextUnit.Location = new Point(847, 485);
             TextUnit.Margin = new Padding(2);
             TextUnit.Name = "TextUnit";
-            TextUnit.Size = new Size(302, 31);
+            TextUnit.Size = new Size(302, 27);
             TextUnit.TabIndex = 24;
             TextUnit.TextChanged += TextUnit_TextChanged;
             // 
@@ -220,7 +220,7 @@
             Unit.Location = new Point(784, 485);
             Unit.Margin = new Padding(2, 0, 2, 0);
             Unit.Name = "Unit";
-            Unit.Size = new Size(48, 25);
+            Unit.Size = new Size(39, 20);
             Unit.TabIndex = 23;
             Unit.Text = "Unit";
             // 
@@ -229,7 +229,7 @@
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.LightGray;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
-            BackgroundImageLayout = ImageLayout.Zoom;
+            BackgroundImageLayout = ImageLayout.None;
             Controls.Add(TextUnit);
             Controls.Add(Unit);
             Controls.Add(label6);
