@@ -65,6 +65,10 @@ namespace Vulcanizing_Shop.SupplierFolder
         {
             ClearHelper.ClearText(TextCompanyName, TextLocation, TextContactPerson, TextEmail, TextContactNumber);
         }
-    
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

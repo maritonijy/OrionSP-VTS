@@ -92,5 +92,10 @@ namespace Vulcanizing_Shop.ItemFolder
         {
             ClearHelper.ClearText(TextItemName, TextCategory, TextBrandName, TextUnitCost, TextUnit);
         }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

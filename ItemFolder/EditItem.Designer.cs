@@ -49,7 +49,7 @@
             // ClearButton
             // 
             ClearButton.Anchor = AnchorStyles.Top;
-            ClearButton.Location = new Point(1043, 646);
+            ClearButton.Location = new Point(1042, 687);
             ClearButton.Margin = new Padding(2);
             ClearButton.Name = "ClearButton";
             ClearButton.Size = new Size(106, 37);
@@ -61,7 +61,7 @@
             // SaveButton
             // 
             SaveButton.Anchor = AnchorStyles.Top;
-            SaveButton.Location = new Point(847, 646);
+            SaveButton.Location = new Point(846, 687);
             SaveButton.Margin = new Padding(2);
             SaveButton.Name = "SaveButton";
             SaveButton.Size = new Size(106, 37);
@@ -74,10 +74,10 @@
             // 
             TextUnitCost.Anchor = AnchorStyles.Top;
             TextUnitCost.BackColor = Color.Snow;
-            TextUnitCost.Location = new Point(847, 565);
+            TextUnitCost.Location = new Point(846, 605);
             TextUnitCost.Margin = new Padding(2);
             TextUnitCost.Name = "TextUnitCost";
-            TextUnitCost.Size = new Size(302, 31);
+            TextUnitCost.Size = new Size(302, 27);
             TextUnitCost.TabIndex = 17;
             // 
             // label4
@@ -86,21 +86,21 @@
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(742, 565);
+            label4.Location = new Point(744, 608);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(90, 25);
+            label4.Size = new Size(78, 20);
             label4.TabIndex = 16;
-            label4.Text = "Unit Cost";
+            label4.Text = "Unit Cost:";
             // 
             // TextBrandName
             // 
             TextBrandName.Anchor = AnchorStyles.Top;
             TextBrandName.BackColor = Color.Snow;
-            TextBrandName.Location = new Point(847, 410);
+            TextBrandName.Location = new Point(846, 455);
             TextBrandName.Margin = new Padding(2);
             TextBrandName.Name = "TextBrandName";
-            TextBrandName.Size = new Size(302, 31);
+            TextBrandName.Size = new Size(302, 27);
             TextBrandName.TabIndex = 15;
             // 
             // label3
@@ -109,21 +109,21 @@
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
             label3.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(719, 413);
+            label3.Location = new Point(721, 458);
             label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(113, 25);
+            label3.Size = new Size(101, 20);
             label3.TabIndex = 14;
-            label3.Text = "BrandName";
+            label3.Text = "Brand Name:";
             // 
             // TextCategory
             // 
             TextCategory.Anchor = AnchorStyles.Top;
             TextCategory.BackColor = Color.Snow;
-            TextCategory.Location = new Point(847, 338);
+            TextCategory.Location = new Point(846, 380);
             TextCategory.Margin = new Padding(2);
             TextCategory.Name = "TextCategory";
-            TextCategory.Size = new Size(302, 31);
+            TextCategory.Size = new Size(302, 27);
             TextCategory.TabIndex = 13;
             // 
             // label2
@@ -132,21 +132,21 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(742, 340);
+            label2.Location = new Point(745, 383);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(90, 25);
+            label2.Size = new Size(77, 20);
             label2.TabIndex = 12;
-            label2.Text = "Category";
+            label2.Text = "Category:";
             // 
             // TextItemName
             // 
             TextItemName.Anchor = AnchorStyles.Top;
             TextItemName.BackColor = Color.Snow;
-            TextItemName.Location = new Point(847, 262);
+            TextItemName.Location = new Point(846, 305);
             TextItemName.Margin = new Padding(2);
             TextItemName.Name = "TextItemName";
-            TextItemName.Size = new Size(302, 31);
+            TextItemName.Size = new Size(302, 27);
             TextItemName.TabIndex = 11;
             // 
             // label1
@@ -155,12 +155,12 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(726, 262);
+            label1.Location = new Point(730, 308);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(106, 25);
+            label1.Size = new Size(92, 20);
             label1.TabIndex = 10;
-            label1.Text = "Item Name";
+            label1.Text = "Item Name:";
             // 
             // label5
             // 
@@ -168,21 +168,21 @@
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
             label5.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.Location = new Point(718, 189);
+            label5.Location = new Point(752, 233);
             label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(114, 25);
+            label5.Size = new Size(70, 20);
             label5.TabIndex = 20;
-            label5.Text = "Enter the ID";
+            label5.Text = "Enter ID:";
             // 
             // TextBoxID
             // 
             TextBoxID.Anchor = AnchorStyles.Top;
             TextBoxID.BackColor = Color.Snow;
-            TextBoxID.Location = new Point(847, 189);
+            TextBoxID.Location = new Point(846, 230);
             TextBoxID.Margin = new Padding(2);
             TextBoxID.Name = "TextBoxID";
-            TextBoxID.Size = new Size(302, 31);
+            TextBoxID.Size = new Size(302, 27);
             TextBoxID.TabIndex = 21;
             TextBoxID.TextChanged += TextBoxID_TextChanged;
             // 
@@ -193,10 +193,10 @@
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
             label6.ForeColor = Color.DarkRed;
-            label6.Location = new Point(730, 87);
+            label6.Location = new Point(729, 128);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
-            label6.Size = new Size(534, 60);
+            label6.Size = new Size(453, 50);
             label6.TabIndex = 22;
             label6.Text = "EDIT ITEM DESCRIPTION";
             // 
@@ -204,10 +204,10 @@
             // 
             TextUnit.Anchor = AnchorStyles.Top;
             TextUnit.BackColor = Color.Snow;
-            TextUnit.Location = new Point(847, 485);
+            TextUnit.Location = new Point(846, 530);
             TextUnit.Margin = new Padding(2);
             TextUnit.Name = "TextUnit";
-            TextUnit.Size = new Size(302, 31);
+            TextUnit.Size = new Size(302, 27);
             TextUnit.TabIndex = 24;
             TextUnit.TextChanged += TextUnit_TextChanged;
             // 
@@ -217,19 +217,19 @@
             Unit.AutoSize = true;
             Unit.BackColor = Color.Transparent;
             Unit.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            Unit.Location = new Point(784, 485);
+            Unit.Location = new Point(779, 533);
             Unit.Margin = new Padding(2, 0, 2, 0);
             Unit.Name = "Unit";
-            Unit.Size = new Size(48, 25);
+            Unit.Size = new Size(43, 20);
             Unit.TabIndex = 23;
-            Unit.Text = "Unit";
+            Unit.Text = "Unit:";
             // 
             // EditItem
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.LightGray;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
-            BackgroundImageLayout = ImageLayout.Zoom;
+            BackgroundImageLayout = ImageLayout.None;
             Controls.Add(TextUnit);
             Controls.Add(Unit);
             Controls.Add(label6);

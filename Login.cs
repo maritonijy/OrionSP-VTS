@@ -28,19 +28,20 @@ namespace Vulcanizing_Shop
 
         private void Login_Click(object sender, EventArgs e)
         {
-
             if (!string.IsNullOrWhiteSpace(UsernameTextBox.Text) &&
                 !string.IsNullOrWhiteSpace(PasswordTextBox.Text))
             {
                 if (UsernameTextBox.Text == "Admin" && PasswordTextBox.Text == "Password123")
                 {
-                    HomeForm homeForm = new HomeForm();
-                    homeForm.Show();
-
-                    //hide the current form
                     this.Hide();
-                }
 
+                    HomeForm homeForm = new HomeForm();
+                    homeForm.ShowDialog();
+
+                    UsernameTextBox.Clear();
+                    PasswordTextBox.Clear();
+                    this.Show();
+                }
                 else
                 {
                     MessageBox.Show("Invalid username or password.");
@@ -98,6 +99,11 @@ namespace Vulcanizing_Shop
         }
 
         private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click_1(object sender, EventArgs e)
         {
 
         }
