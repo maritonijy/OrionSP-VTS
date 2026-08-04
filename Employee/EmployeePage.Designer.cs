@@ -139,6 +139,7 @@
             DeleteButton5.TabIndex = 54;
             DeleteButton5.Text = "Delete";
             DeleteButton5.UseVisualStyleBackColor = true;
+            DeleteButton5.Click += DeleteButton5_Click;
             // 
             // DeleteButton4
             // 
@@ -148,6 +149,7 @@
             DeleteButton4.TabIndex = 53;
             DeleteButton4.Text = "Delete";
             DeleteButton4.UseVisualStyleBackColor = true;
+            DeleteButton4.Click += DeleteButton4_Click;
             // 
             // DeleteButton3
             // 
@@ -157,6 +159,7 @@
             DeleteButton3.TabIndex = 52;
             DeleteButton3.Text = "Delete";
             DeleteButton3.UseVisualStyleBackColor = true;
+            DeleteButton3.Click += DeleteButton3_Click;
             // 
             // DeleteButton2
             // 

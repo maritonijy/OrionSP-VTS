@@ -149,7 +149,7 @@ namespace Vulcanizing_Shop.Employee
                 return;
             }
 
-            string connString = "Server=.;Database=VulcanizingShopDB;Integrated Security=True;TrustServerCertificate=True;";
+            string connString = DbConfig.connectionString;
             using (var conn = new SqlConnection(connString))
             using (var cmd = new SqlCommand("DELETE FROM Employees WHERE EmployeeID = @EmployeeID", conn))
             {
@@ -182,7 +182,106 @@ namespace Vulcanizing_Shop.Employee
                 return;
             }
 
-            string connString = "Server=.;Database=VulcanizingShopDB;Integrated Security=True;TrustServerCertificate=True;";
+            string connString = DbConfig.connectionString;
+            using (var conn = new SqlConnection(connString))
+            using (var cmd = new SqlCommand("DELETE FROM Employees WHERE EmployeeID = @EmployeeID", conn))
+            {
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+
+                conn.Open();
+                int rows = cmd.ExecuteNonQuery();
+
+                MessageBox.Show(rows > 0
+                    ? "Employee deleted successfully!"
+                    : "No employee found with that ID.");
+            }
+        }
+
+        private void DeleteButton3_Click(object sender, EventArgs e)
+        {
+            // Confirm first
+            if (MessageBox.Show("Are you sure you want to delete this employee?",
+                                "Confirm Delete",
+                                MessageBoxButtons.YesNo,
+                                MessageBoxIcon.Warning) == DialogResult.No)
+            {
+                return; // user cancelled
+            }
+
+            // Validate EmployeeID
+            if (!int.TryParse(textBoxEmpID3.Text.Trim(), out int employeeId))
+            {
+                MessageBox.Show("Invalid Employee ID.");
+                return;
+            }
+
+            string connString = DbConfig.connectionString;
+            using (var conn = new SqlConnection(connString))
+            using (var cmd = new SqlCommand("DELETE FROM Employees WHERE EmployeeID = @EmployeeID", conn))
+            {
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+
+                conn.Open();
+                int rows = cmd.ExecuteNonQuery();
+
+                MessageBox.Show(rows > 0
+                    ? "Employee deleted successfully!"
+                    : "No employee found with that ID.");
+            }
+        }
+
+        private void DeleteButton4_Click(object sender, EventArgs e)
+        {
+            // Confirm first
+            if (MessageBox.Show("Are you sure you want to delete this employee?",
+                                "Confirm Delete",
+                                MessageBoxButtons.YesNo,
+                                MessageBoxIcon.Warning) == DialogResult.No)
+            {
+                return; // user cancelled
+            }
+
+            // Validate EmployeeID
+            if (!int.TryParse(textBoxEmpID4.Text.Trim(), out int employeeId))
+            {
+                MessageBox.Show("Invalid Employee ID.");
+                return;
+            }
+
+            string connString = DbConfig.connectionString;
+            using (var conn = new SqlConnection(connString))
+            using (var cmd = new SqlCommand("DELETE FROM Employees WHERE EmployeeID = @EmployeeID", conn))
+            {
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+
+                conn.Open();
+                int rows = cmd.ExecuteNonQuery();
+
+                MessageBox.Show(rows > 0
+                    ? "Employee deleted successfully!"
+                    : "No employee found with that ID.");
+            }
+        }
+
+        private void DeleteButton5_Click(object sender, EventArgs e)
+        {
+            // Confirm first
+            if (MessageBox.Show("Are you sure you want to delete this employee?",
+                                "Confirm Delete",
+                                MessageBoxButtons.YesNo,
+                                MessageBoxIcon.Warning) == DialogResult.No)
+            {
+                return; // user cancelled
+            }
+
+            // Validate EmployeeID
+            if (!int.TryParse(textBoxEmpID5.Text.Trim(), out int employeeId))
+            {
+                MessageBox.Show("Invalid Employee ID.");
+                return;
+            }
+
+            string connString = DbConfig.connectionString;
             using (var conn = new SqlConnection(connString))
             using (var cmd = new SqlCommand("DELETE FROM Employees WHERE EmployeeID = @EmployeeID", conn))
             {
@@ -197,5 +296,5 @@ namespace Vulcanizing_Shop.Employee
             }
         }
     }
-    }
+}
 
