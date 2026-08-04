@@ -14,6 +14,7 @@ namespace Vulcanizing_Shop
 {
     public partial class HomeForm : Form
     {
+        private Button activeButton;
         public HomeForm()
         {
             InitializeComponent();
@@ -32,6 +33,14 @@ namespace Vulcanizing_Shop
         private void ItemButton_Click(object sender, EventArgs e)
         {
             PageLoader.LoadPage(MainPanel, new ItemPage());
+
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
         }
 
         private void panel5_Paint(object sender, PaintEventArgs e)
@@ -68,11 +77,130 @@ namespace Vulcanizing_Shop
         private void button7_Click(object sender, EventArgs e)
         {
             PageLoader.LoadPage(MainPanel, new SupplierPage());
+
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
         }
 
         private void pictureBox1_Click_1(object sender, EventArgs e)
         {
-          
+
+        }
+
+        private void button13_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button11_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button12_Click(object sender, EventArgs e)
+        {
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+
+            // Reset the previously active button
+            if (activeButton != null)
+                activeButton.BackColor = SystemColors.Control;
+
+            // Highlight the new active button
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
         }
     }
 }
