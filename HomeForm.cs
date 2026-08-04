@@ -202,5 +202,20 @@ namespace Vulcanizing_Shop
             activeButton = (Button)sender;
             activeButton.BackColor = Color.LightBlue;
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+        private void Logout_btn_Click(object sender, EventArgs e)
+        {
+            if (MessageBox.Show("Are you sure you want to logout?",
+                "Logout",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                this.Close();
+            }
+        }
     }
 }

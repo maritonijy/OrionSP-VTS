@@ -30,7 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HomeForm));
             panel1 = new Panel();
-            button1 = new Button();
+            Logout_btn = new Button();
             button13 = new Button();
             button12 = new Button();
             button11 = new Button();
@@ -69,7 +69,7 @@
             // panel1
             // 
             panel1.BackColor = Color.Maroon;
-            panel1.Controls.Add(button1);
+            panel1.Controls.Add(Logout_btn);
             panel1.Controls.Add(button13);
             panel1.Controls.Add(button12);
             panel1.Controls.Add(button11);
@@ -94,20 +94,20 @@
             panel1.TabIndex = 0;
             panel1.Paint += panel1_Paint;
             // 
-            // button1
+            // Logout_btn
             // 
-            button1.BackColor = Color.Ivory;
-            button1.Cursor = Cursors.Hand;
-            button1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.ForeColor = SystemColors.ActiveCaptionText;
-            button1.Location = new Point(47, 925);
-            button1.Margin = new Padding(2);
-            button1.Name = "button1";
-            button1.Size = new Size(168, 37);
-            button1.TabIndex = 15;
-            button1.Text = "Logout";
-            button1.UseVisualStyleBackColor = false;
-            // 
+            Logout_btn.BackColor = Color.Ivory;
+            Logout_btn.Cursor = Cursors.Hand;
+            Logout_btn.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            Logout_btn.ForeColor = SystemColors.ActiveCaptionText;
+            Logout_btn.Location = new Point(47, 925);
+            Logout_btn.Margin = new Padding(2);
+            Logout_btn.Name = "Logout_btn";
+            Logout_btn.Size = new Size(168, 37);
+            Logout_btn.TabIndex = 15;
+            Logout_btn.Text = "Logout";
+            Logout_btn.UseVisualStyleBackColor = false;
+            Logout_btn.Click += Logout_btn_Click;            // 
             // button13
             // 
             button13.BackColor = Color.Ivory;
@@ -466,6 +466,6 @@
         private Button button13;
         private Button button12;
         private Button button11;
-        private Button button1;
+        private Button Logout_btn;
     }
 }
