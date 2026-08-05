@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Vulcanizing_Shop.AdvancesFolder;
 using Vulcanizing_Shop.Employee;
 using Vulcanizing_Shop.RootFolder;
 using Vulcanizing_Shop.SupplierFolder;
@@ -222,11 +223,14 @@ namespace Vulcanizing_Shop
             activeButton = (Button)sender;
             activeButton.BackColor = Color.LightBlue;
 
+
         }
 
-     
+        private void button1_Click(object sender, EventArgs e)
+        {
 
-        private void Logout_btn_Click_1(object sender, EventArgs e)
+        }
+        private void Logout_btn_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show("Are you sure you want to logout?",
                 "Logout",
@@ -235,6 +239,21 @@ namespace Vulcanizing_Shop
             {
                 this.Close();
             }
+        }
+
+        private void button6_Click_1(object sender, EventArgs e)
+        {
+
+            PageLoader.LoadPage(MainPanel, new AdvancedPage());
+
+            //Active Color 
+            if (activeButton != null)
+            
+                activeButton.BackColor = SystemColors.Control;
+
+                activeButton = (Button)sender;
+                activeButton.BackColor = Color.LightBlue;
+            
         }
     }
 }
