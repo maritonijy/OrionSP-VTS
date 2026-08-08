@@ -12,11 +12,13 @@ using Vulcanizing_Shop.Employee;
 using Vulcanizing_Shop.RootFolder;
 using Vulcanizing_Shop.SupplierFolder;
 
-
 namespace Vulcanizing_Shop
 {
     public partial class HomeForm : Form
+
     {
+        private System.Media.SystemSound clickSound = System.Media.SystemSounds.Asterisk;
+
         private Button activeButton;
         public HomeForm()
         {
@@ -230,14 +232,27 @@ namespace Vulcanizing_Shop
         {
 
         }
-        private void Logout_btn_Click(object sender, EventArgs e)
+
+        private async void Logout_btn_Click(object sender, EventArgs e)
         {
+            System.Media.SystemSounds.Beep.Play();
+            await Task.Delay(80);
+
             if (MessageBox.Show("Are you sure you want to logout?",
                 "Logout",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question) == DialogResult.Yes)
             {
-                this.Close();
+                MainForm loginForm = Application.OpenForms
+                    .OfType<MainForm>()
+                    .FirstOrDefault();
+
+                if (loginForm != null)
+                {
+                    this.Hide();
+                    loginForm.Show();
+                    loginForm.ResetLogin();
+                }
             }
         }
 

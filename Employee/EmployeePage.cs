@@ -28,7 +28,7 @@ namespace Vulcanizing_Shop.Employee
             textBoxName4.ReadOnly = true;
             textBoxEmpID5.ReadOnly = true;
             textBoxName5.ReadOnly = true;
-            this.DoubleBuffered = true;
+            
 
             string connString = DbConfig.connectionString;
 

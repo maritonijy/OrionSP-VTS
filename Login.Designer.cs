@@ -109,10 +109,11 @@
             UsernameTextBox.Size = new Size(350, 25);
             UsernameTextBox.TabIndex = 4;
             UsernameTextBox.TextChanged += UsernameTextBox_TextChanged;
+            UsernameTextBox.Enter += UsernameTextBox_Enter;
             UsernameTextBox.KeyDown += UsernameTextBox_KeyDown;
-            // 
+
             // PasswordTextBox
-            // 
+
             PasswordTextBox.Anchor = AnchorStyles.Top;
             PasswordTextBox.BackColor = SystemColors.InactiveBorder;
             PasswordTextBox.BorderStyle = BorderStyle.None;
@@ -123,8 +124,8 @@
             PasswordTextBox.Size = new Size(347, 25);
             PasswordTextBox.TabIndex = 5;
             PasswordTextBox.UseSystemPasswordChar = true;
-            PasswordTextBox.KeyDown += LoginButton_KeyDown;
-            // 
+            PasswordTextBox.Enter += PasswordTextBox_Enter;
+            PasswordTextBox.KeyDown += PasswordTextBox_KeyDown;
             // label2
             // 
             label2.Anchor = AnchorStyles.Top;
@@ -283,6 +284,7 @@
             // 
             // MainForm
             // 
+            AcceptButton = LoginButon;
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.FromArgb(248, 249, 250);
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
@@ -307,9 +309,9 @@
             Name = "MainForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";
-            WindowState = FormWindowState.Minimized;
-            Load += MainForm_Load;
-            KeyDown += LoginButton_KeyDown;
+            WindowState = FormWindowState.Normal;
+            this.Load += MainForm_Load;
+            this.Shown += MainForm_Shown;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)iconPictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)iconPictureBox2).EndInit();
