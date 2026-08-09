@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EmployeePage));
             button1 = new Button();
             BottomPanel = new Panel();
             CenterPanel = new Panel();
@@ -97,8 +96,9 @@
             // 
             // CenterPanel
             // 
-            CenterPanel.BackgroundImage = (Image)resources.GetObject("CenterPanel.BackgroundImage");
-            CenterPanel.BackgroundImageLayout = ImageLayout.None;
+            CenterPanel.BackColor = SystemColors.Control;
+            CenterPanel.BackgroundImage = Properties.Resources.bg4;
+            CenterPanel.BackgroundImageLayout = ImageLayout.Zoom;
             CenterPanel.Controls.Add(DeleteButton5);
             CenterPanel.Controls.Add(DeleteButton4);
             CenterPanel.Controls.Add(DeleteButton3);
@@ -413,19 +413,25 @@
             // 
             // pictureBox2
             // 
+            pictureBox2.ErrorImage = null;
+            pictureBox2.InitialImage = null;
             pictureBox2.Location = new Point(550, 54);
             pictureBox2.Margin = new Padding(2);
             pictureBox2.Name = "pictureBox2";
             pictureBox2.Size = new Size(230, 162);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 26;
             pictureBox2.TabStop = false;
             // 
             // pictureBox1
             // 
+            pictureBox1.ErrorImage = null;
+            pictureBox1.InitialImage = null;
             pictureBox1.Location = new Point(180, 54);
             pictureBox1.Margin = new Padding(2);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(230, 162);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 25;
             pictureBox1.TabStop = false;
             pictureBox1.Click += pictureBox1_Click;

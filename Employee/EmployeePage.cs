@@ -17,6 +17,15 @@ namespace Vulcanizing_Shop.Employee
         public EmployeePage()
         {
             InitializeComponent();
+            this.SetStyle(ControlStyles.UserPaint |
+                          ControlStyles.AllPaintingInWmPaint |
+                          ControlStyles.OptimizedDoubleBuffer, true);
+            this.UpdateStyles();
+
+            this.BackgroundImage = Properties.Resources.bg4;
+            this.BackgroundImageLayout = ImageLayout.Stretch;
+            EnableDoubleBuffer(CenterPanel);
+
 
             textBoxEmpID1.ReadOnly = true;
             textBoxName1.ReadOnly = true;
@@ -28,7 +37,6 @@ namespace Vulcanizing_Shop.Employee
             textBoxName4.ReadOnly = true;
             textBoxEmpID5.ReadOnly = true;
             textBoxName5.ReadOnly = true;
-            
 
             string connString = DbConfig.connectionString;
 
@@ -45,12 +53,15 @@ namespace Vulcanizing_Shop.Employee
                         string empName = reader["Name"].ToString();
 
                         Image img = null;
+
                         if (reader["Picture"] != DBNull.Value)
                         {
                             byte[] imgBytes = (byte[])reader["Picture"];
+
                             using (var ms = new MemoryStream(imgBytes))
+                            using (var tempImage = Image.FromStream(ms))
                             {
-                                img = Image.FromStream(ms);
+                                img = new Bitmap(tempImage);
                             }
                         }
 
@@ -92,7 +103,9 @@ namespace Vulcanizing_Shop.Employee
 
                         index++;
                     }
+
                 }
+
             }
 
 
@@ -101,9 +114,9 @@ namespace Vulcanizing_Shop.Employee
 
         private void EmployeePage_Load(object sender, EventArgs e)
         {
-
+            CenterPanel.BackgroundImage = Properties.Resources.bg4;
+            CenterPanel.BackgroundImageLayout = ImageLayout.Stretch;
         }
-
 
 
         private void button1_Click(object sender, EventArgs e)
@@ -294,6 +307,13 @@ namespace Vulcanizing_Shop.Employee
                     ? "Employee deleted successfully!"
                     : "No employee found with that ID.");
             }
+        }
+        private void EnableDoubleBuffer(Control control)
+        {
+            typeof(Control).GetProperty("DoubleBuffered",
+                System.Reflection.BindingFlags.NonPublic |
+                System.Reflection.BindingFlags.Instance)
+                .SetValue(control, true, null);
         }
     }
 }

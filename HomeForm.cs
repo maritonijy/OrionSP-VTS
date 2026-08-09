@@ -132,11 +132,9 @@ namespace Vulcanizing_Shop
 
         private void button3_Click(object sender, EventArgs e)
         {
-            // Reset the previously active button
             if (activeButton != null)
                 activeButton.BackColor = SystemColors.Control;
 
-            // Highlight the new active button
             activeButton = (Button)sender;
             activeButton.BackColor = Color.LightBlue;
         }
@@ -217,15 +215,11 @@ namespace Vulcanizing_Shop
         {
             PageLoader.LoadPage(MainPanel, new EmployeePage());
 
-            // Reset the previously active button
             if (activeButton != null)
                 activeButton.BackColor = SystemColors.Control;
 
-            // Highlight the new active button
             activeButton = (Button)sender;
             activeButton.BackColor = Color.LightBlue;
-
-
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -263,12 +257,17 @@ namespace Vulcanizing_Shop
 
             //Active Color 
             if (activeButton != null)
-            
+
                 activeButton.BackColor = SystemColors.Control;
 
-                activeButton = (Button)sender;
-                activeButton.BackColor = Color.LightBlue;
-            
+            activeButton = (Button)sender;
+            activeButton.BackColor = Color.LightBlue;
+
+        }
+
+        private void MainPanel_click(object sender, EventArgs e)
+        {
+
         }
     }
 }

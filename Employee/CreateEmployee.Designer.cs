@@ -40,8 +40,8 @@
             label1 = new Label();
             TextEmployeeID = new TextBox();
             label4 = new Label();
-            PictureBoxMain = new PictureBox();
             ButtonChoosePhoto = new Button();
+            PictureBoxMain = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)PictureBoxMain).BeginInit();
             SuspendLayout();
             // 
@@ -52,7 +52,7 @@
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Segoe UI", 22.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.DarkRed;
-            label6.Location = new Point(578, 104);
+            label6.Location = new Point(642, 116);
             label6.Margin = new Padding(2, 0, 2, 0);
             label6.Name = "label6";
             label6.Size = new Size(394, 50);
@@ -62,7 +62,7 @@
             // ClearButton
             // 
             ClearButton.Anchor = AnchorStyles.Top;
-            ClearButton.Location = new Point(802, 560);
+            ClearButton.Location = new Point(866, 649);
             ClearButton.Margin = new Padding(2);
             ClearButton.Name = "ClearButton";
             ClearButton.Size = new Size(68, 27);
@@ -73,7 +73,7 @@
             // SaveButton
             // 
             SaveButton.Anchor = AnchorStyles.Top;
-            SaveButton.Location = new Point(677, 560);
+            SaveButton.Location = new Point(741, 649);
             SaveButton.Margin = new Padding(2);
             SaveButton.Name = "SaveButton";
             SaveButton.Size = new Size(68, 27);
@@ -86,7 +86,7 @@
             // 
             TextLastName.Anchor = AnchorStyles.Top;
             TextLastName.BackColor = Color.Snow;
-            TextLastName.Location = new Point(693, 383);
+            TextLastName.Location = new Point(757, 395);
             TextLastName.Margin = new Padding(2);
             TextLastName.Name = "TextLastName";
             TextLastName.Size = new Size(194, 27);
@@ -98,7 +98,7 @@
             ContactPerson.AutoSize = true;
             ContactPerson.BackColor = Color.Transparent;
             ContactPerson.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            ContactPerson.Location = new Point(592, 383);
+            ContactPerson.Location = new Point(656, 395);
             ContactPerson.Margin = new Padding(2, 0, 2, 0);
             ContactPerson.Name = "ContactPerson";
             ContactPerson.Size = new Size(88, 20);
@@ -109,7 +109,7 @@
             // 
             TextFirstName.Anchor = AnchorStyles.Top;
             TextFirstName.BackColor = Color.Snow;
-            TextFirstName.Location = new Point(693, 321);
+            TextFirstName.Location = new Point(757, 333);
             TextFirstName.Margin = new Padding(2);
             TextFirstName.Name = "TextFirstName";
             TextFirstName.Size = new Size(194, 27);
@@ -122,7 +122,7 @@
             label2.AutoSize = true;
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(590, 321);
+            label2.Location = new Point(654, 333);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
             label2.Size = new Size(90, 20);
@@ -133,7 +133,7 @@
             // 
             TextName.Anchor = AnchorStyles.Top;
             TextName.BackColor = Color.Snow;
-            TextName.Location = new Point(693, 253);
+            TextName.Location = new Point(757, 265);
             TextName.Margin = new Padding(2);
             TextName.Name = "TextName";
             TextName.Size = new Size(194, 27);
@@ -145,7 +145,7 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(623, 253);
+            label1.Location = new Point(687, 265);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
             label1.Size = new Size(55, 20);
@@ -156,7 +156,7 @@
             // 
             TextEmployeeID.Anchor = AnchorStyles.Top;
             TextEmployeeID.BackColor = Color.Snow;
-            TextEmployeeID.Location = new Point(693, 194);
+            TextEmployeeID.Location = new Point(757, 206);
             TextEmployeeID.Margin = new Padding(2);
             TextEmployeeID.Name = "TextEmployeeID";
             TextEmployeeID.Size = new Size(194, 27);
@@ -169,28 +169,17 @@
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
             label4.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(578, 194);
+            label4.Location = new Point(642, 206);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
             label4.Size = new Size(101, 20);
             label4.TabIndex = 51;
             label4.Text = "Employee ID:";
             // 
-            // PictureBoxMain
-            // 
-            PictureBoxMain.Anchor = AnchorStyles.None;
-            PictureBoxMain.Location = new Point(735, 425);
-            PictureBoxMain.Margin = new Padding(2);
-            PictureBoxMain.Name = "PictureBoxMain";
-            PictureBoxMain.Size = new Size(94, 70);
-            PictureBoxMain.SizeMode = PictureBoxSizeMode.Zoom;
-            PictureBoxMain.TabIndex = 53;
-            PictureBoxMain.TabStop = false;
-            // 
             // ButtonChoosePhoto
             // 
             ButtonChoosePhoto.Anchor = AnchorStyles.Top;
-            ButtonChoosePhoto.Location = new Point(712, 509);
+            ButtonChoosePhoto.Location = new Point(771, 598);
             ButtonChoosePhoto.Margin = new Padding(2);
             ButtonChoosePhoto.Name = "ButtonChoosePhoto";
             ButtonChoosePhoto.Size = new Size(136, 27);
@@ -199,14 +188,26 @@
             ButtonChoosePhoto.UseVisualStyleBackColor = true;
             ButtonChoosePhoto.Click += ButtonChoosePhoto_Click_1;
             // 
+            // PictureBoxMain
+            // 
+            PictureBoxMain.ErrorImage = null;
+            PictureBoxMain.InitialImage = null;
+            PictureBoxMain.Location = new Point(771, 444);
+            PictureBoxMain.Margin = new Padding(2);
+            PictureBoxMain.Name = "PictureBoxMain";
+            PictureBoxMain.Size = new Size(150, 150);
+            PictureBoxMain.TabIndex = 55;
+            PictureBoxMain.TabStop = false;
+            PictureBoxMain.Click += PictureBoxMain_Click_1;
+            // 
             // CreateEmployee
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
-            BackgroundImageLayout = ImageLayout.Zoom;
-            Controls.Add(ButtonChoosePhoto);
+            BackgroundImageLayout = ImageLayout.None;
             Controls.Add(PictureBoxMain);
+            Controls.Add(ButtonChoosePhoto);
             Controls.Add(TextEmployeeID);
             Controls.Add(label4);
             Controls.Add(label6);
@@ -220,8 +221,9 @@
             Controls.Add(label1);
             DoubleBuffered = true;
             Margin = new Padding(2);
+            MinimumSize = new Size(200, 200);
             Name = "CreateEmployee";
-            Size = new Size(1920, 1080);
+            Size = new Size(1902, 1033);
             Load += CreateEmployee_Load;
             ((System.ComponentModel.ISupportInitialize)PictureBoxMain).EndInit();
             ResumeLayout(false);
@@ -241,7 +243,7 @@
         private Label label1;
         private TextBox TextEmployeeID;
         private Label label4;
-        private PictureBox PictureBoxMain;
         private Button ButtonChoosePhoto;
+        private PictureBox PictureBoxMain;
     }
 }

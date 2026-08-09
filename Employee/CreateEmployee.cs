@@ -5,6 +5,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -18,6 +19,9 @@ namespace Vulcanizing_Shop.Employee
         public CreateEmployee()
         {
             InitializeComponent();
+            this.AutoScaleMode = AutoScaleMode.None;
+            this.SuspendLayout();
+            this.ResumeLayout(false);
         }
 
         private void CreateEmployee_Load(object sender, EventArgs e)
@@ -82,6 +86,16 @@ namespace Vulcanizing_Shop.Employee
         }
 
         private void TextEmployeeID_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void PictureBoxMain_Click(object sender, EventArgs e)
+        {
+     
+        }
+
+        private void PictureBoxMain_Click_1(object sender, EventArgs e)
         {
 
         }
