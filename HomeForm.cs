@@ -9,6 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Vulcanizing_Shop.AdvancesFolder;
 using Vulcanizing_Shop.Employee;
+using Vulcanizing_Shop.Labor;
 using Vulcanizing_Shop.RootFolder;
 using Vulcanizing_Shop.SupplierFolder;
 
@@ -268,6 +269,11 @@ namespace Vulcanizing_Shop
         private void MainPanel_click(object sender, EventArgs e)
         {
 
+        }
+
+        private void button2_Click_1(object sender, EventArgs e)
+        {
+            PageLoader.LoadPage(MainPanel, new LaborPage());
         }
     }
 }
