@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24171b">
+  <title>Orion Garage | Tire shop operations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">O</div>
+        <div>
+          <strong>ORION GARAGE</strong>
+          <span>VULCANIZING SHOP</span>
+        </div>
+      </div>
+      <div class="shop-status"><span class="status-dot"></span> Shop is open <span class="status-hours">08:00–18:00</span></div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-item" data-view="jobs"><span class="nav-icon">▣</span>Service jobs</button>
+        <button class="nav-item" data-view="inventory"><span class="nav-icon">▤</span>Inventory</button>
+        <button class="nav-item" data-view="customers"><span class="nav-icon">♙</span>Customers</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span class="help-icon">✦</span>
+          <strong>Keep the bay moving</strong>
+          <p>Track every job from intake to release.</p>
+        </div>
+        <div class="user-chip"><div class="avatar">AD</div><div><strong>Admin</strong><span>Manager account</span></div><button class="icon-button" title="Account options">•••</button></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" id="menuButton" aria-label="Open menu">☰</button>
+        <div class="breadcrumbs"><span>Orion Garage</span><b>/</b><strong id="breadcrumbLabel">Overview</strong></div>
+        <div class="topbar-actions"><span class="today" id="todayLabel"></span><button class="icon-button notification" title="Notifications">♢<i></i></button><button class="profile-button"><span class="avatar small">AD</span><span>Admin</span><span class="chevron">⌄</span></button></div>
+      </header>
+
+      <section class="view active" id="dashboardView">
+        <div class="page-heading"><div><span class="eyebrow">Wednesday, December 16, 2026</span><h1>Good morning, Admin.</h1><p>Here’s what’s happening around the shop today.</p></div><button class="button primary" data-action="new-job">+ New service job</button></div>
+        <div class="metric-grid">
+          <article class="metric-card accent-coral"><div class="metric-top"><span>Jobs today</span><span class="metric-badge up">+12%</span></div><strong id="jobsMetric">8</strong><small>vs. 7 yesterday</small><div class="mini-bars"><i style="height:35%"></i><i style="height:52%"></i><i style="height:43%"></i><i style="height:65%"></i><i style="height:54%"></i><i style="height:78%"></i><i style="height:88%"></i></div></article>
+          <article class="metric-card accent-gold"><div class="metric-top"><span>Revenue today</span><span class="metric-badge up">+8.4%</span></div><strong id="revenueMetric">₱18,450</strong><small>₱2,306 average job</small><div class="sparkline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card accent-blue"><div class="metric-top"><span>Open jobs</span><span class="metric-badge neutral">3 bays</span></div><strong id="openMetric">5</strong><small>2 waiting for parts</small><div class="progress-line"><i style="width:62%"></i></div><div class="progress-label"><span>Bay capacity</span><b>62%</b></div></article>
+          <article class="metric-card accent-green"><div class="metric-top"><span>Stock health</span><span class="metric-badge good">Good</span></div><strong id="stockMetric">94%</strong><small>3 items need attention</small><div class="progress-line green"><i style="width:94%"></i></div><div class="progress-label"><span>Available inventory</span><b>94%</b></div></article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel jobs-panel"><div class="panel-heading"><div><span class="eyebrow">Live board</span><h2>Today’s service jobs</h2></div><button class="text-button" data-view-link="jobs">View all <span>→</span></button></div><div class="job-list" id="dashboardJobs"></div></article>
+          <div class="side-stack"><article class="panel schedule-panel"><div class="panel-heading"><div><span class="eyebrow">Next up</span><h2>Bay schedule</h2></div><span class="live-pill"><i></i>Live</span></div><div class="schedule-item"><span class="time">09:30</span><div><strong>Bay 1 · Marites D.</strong><small>Wheel alignment · SUV</small></div><span class="schedule-dot coral"></span></div><div class="schedule-item"><span class="time">10:15</span><div><strong>Bay 2 · Carlo R.</strong><small>Patch &amp; balance · Sedan</small></div><span class="schedule-dot gold"></span></div><div class="schedule-item"><span class="time">11:00</span><div><strong>Bay 3 · Walk-in</strong><small>Tire change · Pickup</small></div><span class="schedule-dot blue"></span></div></article><article class="panel stock-panel"><div class="panel-heading"><div><span class="eyebrow">Inventory watch</span><h2>Needs attention</h2></div><button class="text-button" data-view-link="inventory">Manage <span>→</span></button></div><div class="stock-alert"><span class="stock-icon tire">◉</span><div><strong>195/65 R15 tire</strong><small>Only 2 left in stock</small></div><span class="warning-tag">Low</span></div><div class="stock-alert"><span class="stock-icon oil">⌁</span><div><strong>Wheel weights</strong><small>Reorder point reached</small></div><span class="warning-tag">Order</span></div></article></div>
+        </div>
+      </section>
+
+      <section class="view" id="jobsView">
+        <div class="page-heading"><div><span class="eyebrow">Operations</span><h1>Service jobs</h1><p>Keep every customer, vehicle, and bay moving together.</p></div><button class="button primary" data-action="new-job">+ New service job</button></div>
+        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="jobSearch" type="search" placeholder="Search by customer, vehicle, or job..."></div><div class="filter-group"><button class="filter-button active" data-job-filter="all">All jobs</button><button class="filter-button" data-job-filter="waiting">Waiting</button><button class="filter-button" data-job-filter="progress">In progress</button><button class="filter-button" data-job-filter="ready">Ready</button></div></div>
+        <article class="panel table-panel"><div class="table-heading"><div><h2>Job queue</h2><span id="jobCount">8 active jobs</span></div><button class="icon-button">↕</button></div><div class="table-wrap"><table><thead><tr><th>Customer / vehicle</th><th>Service</th><th>Bay</th><th>Assigned to</th><th>Status</th><th></th></tr></thead><tbody id="jobsTable"></tbody></table></div></article>
+      </section>
+
+      <section class="view" id="inventoryView">
+        <div class="page-heading"><div><span class="eyebrow">Stock room</span><h1>Inventory</h1><p>Know what’s ready for today’s next repair.</p></div><button class="button primary" data-action="new-item">+ Add inventory</button></div>
+        <div class="inventory-summary"><div><span>Total SKUs</span><strong id="skuCount">24</strong></div><div><span>Stock value</span><strong>₱284,600</strong></div><div><span>Low stock</span><strong class="danger-text" id="lowStockCount">3</strong></div><div><span>Last updated</span><strong>Just now</strong></div></div>
+        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="inventorySearch" type="search" placeholder="Search item, brand, or category..."></div><div class="filter-group"><button class="filter-button active" data-stock-filter="all">All items</button><button class="filter-button" data-stock-filter="tires">Tires</button><button class="filter-button" data-stock-filter="parts">Parts</button><button class="filter-button" data-stock-filter="low">Low stock</button></div></div>
+        <article class="panel table-panel"><div class="table-heading"><div><h2>Inventory list</h2><span>Updated automatically in this browser</span></div></div><div class="table-wrap"><table><thead><tr><th>Item</th><th>Category</th><th>Brand</th><th>On hand</th><th>Unit cost</th><th>Status</th><th></th></tr></thead><tbody id="inventoryTable"></tbody></table></div></article>
+      </section>
+
+      <section class="view" id="customersView">
+        <div class="page-heading"><div><span class="eyebrow">Customer book</span><h1>Customers</h1><p>Build trust by remembering every vehicle and visit.</p></div><button class="button primary" data-action="new-customer">+ Add customer</button></div>
+        <div class="customer-grid" id="customerGrid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close icon-button" id="modalClose">×</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast"><span>✓</span><div><strong id="toastTitle">Saved</strong><small id="toastMessage">Your changes are saved locally.</small></div></div>
+  <script src="/app.js"></script>
+</body>
+</html>
