@@ -19,9 +19,6 @@ namespace Vulcanizing_Shop.RootFolder
                 DataGridView tableGrid = new DataGridView { Dock = DockStyle.Fill };
                 tableGrid.DataSource = DatabaseHelper.GetTable(tableName, orderBy);
 
-                // Default: columns auto-size to fit content
-                tableGrid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
-
                 // Force ItemName and BrandName to expand
                 if (tableGrid.Columns.Contains("ItemName"))
                     tableGrid.Columns["ItemName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
@@ -31,18 +28,9 @@ namespace Vulcanizing_Shop.RootFolder
 
 
                 if (tableGrid.Columns.Contains("CompanyName"))
-                    tableGrid.Columns["CompanyName."].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+                    tableGrid.Columns["CompanyName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
-                // Styling
-                tableGrid.DefaultCellStyle.Font = new Font("Segoe UI", 10, FontStyle.Bold);
-                tableGrid.DefaultCellStyle.ForeColor = Color.Black;
-                tableGrid.DefaultCellStyle.BackColor = Color.White;
-                tableGrid.AlternatingRowsDefaultCellStyle.BackColor = Color.MistyRose;
-
-                tableGrid.ColumnHeadersDefaultCellStyle.BackColor = Color.Ivory;
-                tableGrid.ColumnHeadersDefaultCellStyle.ForeColor = Color.Black;
-                tableGrid.ColumnHeadersDefaultCellStyle.Font = new Font("Segoe UI", 11, FontStyle.Bold);
-                tableGrid.EnableHeadersVisualStyles = false;
+                AppTheme.StyleGrid(tableGrid);
 
                 typeof(DataGridView).InvokeMember("DoubleBuffered",
                 System.Reflection.BindingFlags.NonPublic |
@@ -72,9 +60,11 @@ namespace Vulcanizing_Shop.RootFolder
 
             copyId.Click += (s, e) =>
             {
-                if (grid.CurrentRow != null)
+                if (grid.CurrentRow != null && grid.Columns.Contains(idColumnName))
                 {
-                    var idValue = grid.CurrentRow.Cells[idColumnName].Value.ToString();
+                    var idValue = grid.CurrentRow.Cells[idColumnName].Value?.ToString() ?? string.Empty;
+                    if (string.IsNullOrWhiteSpace(idValue))
+                        return;
                     Clipboard.SetText(idValue);
                     MessageBox.Show("ID copied to clipboard " + idValue);
                 }

@@ -29,6 +29,7 @@ namespace Vulcanizing_Shop
 
 
             InitializeComponent();
+            AppTheme.StylePage(this);
 
             ItemPanel.Controls.Clear();
             tableGrid = GridHelper.CreateGrid("Items", "Id ASC");
@@ -42,6 +43,7 @@ namespace Vulcanizing_Shop
 
             // Context menu
             GridHelpers.AttachCopyIdContextMenu(tableGrid, "Id");
+            RadioButtonASC.Checked = true;
         }
         private void ItemPage_Load(object sender, EventArgs e)
         {
@@ -66,21 +68,15 @@ namespace Vulcanizing_Shop
 
         private void SearchButton_Click(object sender, EventArgs e)
         {
-
             string keyword = SearchItemTextBox.Text.Trim();
+            RefreshGrid(string.IsNullOrWhiteSpace(keyword) || keyword == "Enter id or name" ? null : keyword, "Id ASC");
+        }
 
-
-            if (string.IsNullOrWhiteSpace(keyword))
-            {
-                tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
-
-            }
-            else
-            {
-                DataTable results = DatabaseHelper.SearchItems(keyword);
-                tableGrid.DataSource = results;
-            }
-
+        private void RefreshGrid(string? keyword, string orderBy)
+        {
+            tableGrid.DataSource = string.IsNullOrWhiteSpace(keyword)
+                ? DatabaseHelper.GetTable("Items", orderBy)
+                : DatabaseHelper.SearchItems(keyword);
         }
 
         private void RadioButtonASC_CheckedChanged(object sender, EventArgs e)
@@ -90,7 +86,7 @@ namespace Vulcanizing_Shop
             ItemPanel.Controls.Add(tableGrid);
 
             //Add this line
-            tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
+            RefreshGrid(null, "Id ASC");
         }
 
         private void RadioButtonDESC_CheckedChanged(object sender, EventArgs e)
@@ -100,7 +96,7 @@ namespace Vulcanizing_Shop
             ItemPanel.Controls.Add(tableGrid);
 
             // Add this line
-            tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id DESC");
+            RefreshGrid(null, "Id DESC");
         }
 
 
@@ -112,12 +108,12 @@ namespace Vulcanizing_Shop
             {
                 // Reload all rows when empty
 
-                tableGrid.DataSource = DatabaseHelper.GetTable("Items", "Id ASC");
+                RefreshGrid(null, "Id ASC");
             }
             else
             {
                 // Filter by ID or ItemName
-                tableGrid.DataSource = DatabaseHelper.SearchItems(keyword);
+                RefreshGrid(keyword, "Id ASC");
             }
 
         }

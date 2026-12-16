@@ -18,6 +18,7 @@ namespace Vulcanizing_Shop.AdvancesFolder
         public AdvancedPage()
         {
             InitializeComponent();
+            AppTheme.StylePage(this);
 
 
             AdvancedPanel.Controls.Clear();
@@ -31,7 +32,12 @@ namespace Vulcanizing_Shop.AdvancesFolder
             PlaceHolderHelper.AttachPlaceHolder(SearchItemTextBox, "Enter id or name");
 
             // Context menu
-            GridHelpers.AttachCopyIdContextMenu(tableGrid, "AdvancedID");
+            GridHelpers.AttachCopyIdContextMenu(tableGrid, "AdvanceID");
+            SearchButton.Click += SearchButton_Click;
+            SearchItemTextBox.TextChanged += SearchItemTextBox_TextChanged;
+            RadioButtonASC.CheckedChanged += Sort_CheckedChanged;
+            radioButton2.CheckedChanged += Sort_CheckedChanged;
+            RadioButtonASC.Checked = true;
         }
 
         private void AdvancedPanel_Paint(object sender, PaintEventArgs e)
@@ -41,7 +47,30 @@ namespace Vulcanizing_Shop.AdvancesFolder
 
         private void CreateButton_Click(object sender, EventArgs e)
         {
+            MessageBox.Show("Advance creation is not configured yet. Use the existing records table to review entries.", "Coming soon", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
 
+        private void SearchButton_Click(object? sender, EventArgs e) => RefreshGrid();
+
+        private void SearchItemTextBox_TextChanged(object? sender, EventArgs e)
+        {
+            if (SearchItemTextBox.Text.Length == 0 || SearchItemTextBox.Text == "Enter id or name")
+                RefreshGrid();
+        }
+
+        private void Sort_CheckedChanged(object? sender, EventArgs e)
+        {
+            if (((RadioButton)sender!).Checked)
+                RefreshGrid();
+        }
+
+        private void RefreshGrid()
+        {
+            string keyword = SearchItemTextBox.Text.Trim();
+            string orderBy = radioButton2.Checked ? "AdvanceID DESC" : "AdvanceID ASC";
+            tableGrid.DataSource = string.IsNullOrWhiteSpace(keyword) || keyword == "Enter id or name"
+                ? DatabaseHelper.GetTable("Advances", orderBy)
+                : DatabaseHelper.SearchTable("Advances", "AdvanceID", keyword, orderBy);
         }
     }
 }

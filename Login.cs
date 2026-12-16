@@ -7,6 +7,10 @@ namespace Vulcanizing_Shop
         public MainForm()
         {
             InitializeComponent();
+            Text = "Orion-SP | Sign in";
+            AppTheme.StylePrimaryButton(LoginButon);
+            AppTheme.StyleSecondaryButton(ClearButton);
+            LoginButon.Text = "Sign in";
         }
 
         private void UsernameTextBox_KeyDown(object sender, KeyEventArgs e)
