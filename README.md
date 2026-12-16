@@ -3,7 +3,7 @@
 # Requirements
 
 - Visual Studio 2022 or newer with ".NET desktop development" workload
-- .NET 8 SDK
+- .NET 10 SDK with the Windows Desktop Runtime
 - Windows OS
 - NuGet package restore enabled
 - SQL Server or LocalDB installed (for database features)
