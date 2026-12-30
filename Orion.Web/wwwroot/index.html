@@ -9,6 +9,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <style>
+    :root { --ink: #090909; --ink-soft: #4d4d50; --cream: #f5f5f5; --paper: #ffffff; --line: #e4e4e4; --coral: #d71920; --coral-dark: #a90f15; --gold: #b71922; --muted: #818185; --shadow: 0 16px 34px rgba(0, 0, 0, .06); }
+    .brand span { color: #f07a7e; }
+    .help-card { display: none; }
+  </style>
 </head>
 <body>
   <div class="app-shell">
@@ -28,11 +33,6 @@
         <button class="nav-item" data-view="customers"><span class="nav-icon">♙</span>Customers</button>
       </nav>
       <div class="sidebar-bottom">
-        <div class="help-card">
-          <span class="help-icon">✦</span>
-          <strong>Keep the bay moving</strong>
-          <p>Track every job from intake to release.</p>
-        </div>
         <div class="user-chip"><div class="avatar">AD</div><div><strong>Admin</strong><span>Manager account</span></div><button class="icon-button" title="Account options">•••</button></div>
       </div>
     </aside>
