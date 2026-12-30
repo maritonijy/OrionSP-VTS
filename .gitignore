@@ -11,4 +11,7 @@ obj/
 *.dll
 *.db
 App.config
+node_modules/
+Orion.Web/dist/
+Orion.Web/.env
 

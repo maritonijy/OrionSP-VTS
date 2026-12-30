@@ -88,8 +88,11 @@ async function supabaseRequest(path, options = {}) {
 
 async function connectSupabase() {
   try {
-    const configResponse = await fetch("/api/config");
-    supabaseConfig = await configResponse.json();
+    supabaseConfig = {
+      supabaseUrl: import.meta.env.VITE_SUPABASE_URL || "https://mjextgwokakkcarrvqaw.supabase.co",
+      supabaseAnonKey: import.meta.env.VITE_SUPABASE_ANON_KEY || "",
+      connected: Boolean(import.meta.env.VITE_SUPABASE_ANON_KEY)
+    };
     const status = document.querySelector(".shop-status");
     if (!supabaseConfig.connected) {
       status.innerHTML = `<span class="status-dot"></span> Browser data <span class="status-hours">Offline mode</span>`;
