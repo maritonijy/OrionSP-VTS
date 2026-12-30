@@ -5,6 +5,13 @@ const toast = document.querySelector("#toast");
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
+const laptopScreen = document.querySelector(".laptop-screen");
+window.setInterval(() => {
+  laptopScreen.classList.remove("flash");
+  void laptopScreen.offsetWidth;
+  laptopScreen.classList.add("flash");
+}, 6500);
+
 window.addEventListener("scroll", () => {
   header.classList.toggle("scrolled", window.scrollY > 30);
 });
