@@ -3,84 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#24171b">
-  <title>Orion Garage | Tire shop operations</title>
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Orion Garage — dependable vulcanizing, tire care, and road-ready service.">
+  <title>Orion-SP | Vulcanizing and Tire Shop</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
-  <style>
-    :root { --ink: #090909; --ink-soft: #4d4d50; --cream: #f5f5f5; --paper: #ffffff; --line: #e4e4e4; --coral: #d71920; --coral-dark: #a90f15; --gold: #b71922; --muted: #818185; --shadow: 0 16px 34px rgba(0, 0, 0, .06); }
-    .brand span { color: #f07a7e; }
-    .help-card { display: none; }
-  </style>
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <div class="brand">
-        <div class="brand-mark">O</div>
-        <div>
-          <strong>ORION GARAGE</strong>
-          <span>VULCANIZING SHOP</span>
-        </div>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Orion-SP home"><span class="brand-mark">O</span><span class="brand-name">ORION-SP<span>VULCANIZING &amp; TIRES</span></span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a href="#services">Services</a><a href="#tyres">Tires</a><a href="#about">Why Orion</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Visit the shop <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div><div class="hero-glow"></div>
+      <div class="container hero-content">
+        <div class="hero-copy reveal"><span class="kicker"><i></i> Putatan, Muntinlupa</span><h1>Keep moving.<br><em>Stay ready.</em></h1><p>Reliable vulcanizing, tire service, oil changes, and vehicle care for the roads you take every day.</p><div class="hero-actions"><a class="button primary" href="#contact">Visit the shop <span>↗</span></a><a class="button text-button" href="#services">Explore services <span>↓</span></a></div><div class="hero-note"><span class="avatar-stack"><i>O</i><i>S</i><i>P</i></span><span>Trusted local tire care<br><strong>Clear advice. Careful work.</strong></span></div></div>
+        <div class="hero-art reveal delay"><div class="art-label top">ORION / 01</div><div class="tire-shadow"></div><div class="tire"><div class="tire-sidewall">ORION · ROAD READY · 2026</div><div class="tire-rim"><span></span><span></span><span></span><span></span><span></span><b>O</b></div></div><div class="art-label bottom">THE ROAD IS YOURS <span>✦</span></div></div>
       </div>
-      <div class="shop-status"><span class="status-dot"></span> Shop is open <span class="status-hours">08:00–18:00</span></div>
-      <nav class="main-nav" aria-label="Main navigation">
-        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌂</span>Overview</button>
-        <button class="nav-item" data-view="jobs"><span class="nav-icon">▣</span>Service jobs</button>
-        <button class="nav-item" data-view="inventory"><span class="nav-icon">▤</span>Inventory</button>
-        <button class="nav-item" data-view="customers"><span class="nav-icon">♙</span>Customers</button>
-      </nav>
-      <div class="sidebar-bottom">
-        <div class="user-chip"><div class="avatar">AD</div><div><strong>Admin</strong><span>Manager account</span></div><button class="icon-button" title="Account options">•••</button></div>
-      </div>
-    </aside>
+      <div class="hero-foot container"><span>Near South Crest School · Putatan, Muntinlupa</span><span>Call ahead before visiting <b>↓</b></span></div>
+    </section>
 
-    <main class="main-content">
-      <header class="topbar">
-        <button class="mobile-menu icon-button" id="menuButton" aria-label="Open menu">☰</button>
-        <div class="breadcrumbs"><span>Orion Garage</span><b>/</b><strong id="breadcrumbLabel">Overview</strong></div>
-        <div class="topbar-actions"><span class="today" id="todayLabel"></span><button class="icon-button notification" title="Notifications">♢<i></i></button><button class="profile-button"><span class="avatar small">AD</span><span>Admin</span><span class="chevron">⌄</span></button></div>
-      </header>
+    <section class="ticker" aria-label="Orion services"><div><span>VULCANIZING</span><b>✦</b><span>TIRE SERVICE</span><b>✦</b><span>OIL CHANGE</span><b>✦</b><span>VEHICLE CARE</span><b>✦</b><span>VULCANIZING</span><b>✦</b><span>TIRE SERVICE</span></div></section>
 
-      <section class="view active" id="dashboardView">
-        <div class="page-heading"><div><span class="eyebrow">Wednesday, December 16, 2026</span><h1>Good morning, Admin.</h1><p>Here’s what’s happening around the shop today.</p></div><button class="button primary" data-action="new-job">+ New service job</button></div>
-        <div class="metric-grid">
-          <article class="metric-card accent-coral"><div class="metric-top"><span>Jobs today</span><span class="metric-badge up">+12%</span></div><strong id="jobsMetric">8</strong><small>vs. 7 yesterday</small><div class="mini-bars"><i style="height:35%"></i><i style="height:52%"></i><i style="height:43%"></i><i style="height:65%"></i><i style="height:54%"></i><i style="height:78%"></i><i style="height:88%"></i></div></article>
-          <article class="metric-card accent-gold"><div class="metric-top"><span>Revenue today</span><span class="metric-badge up">+8.4%</span></div><strong id="revenueMetric">₱18,450</strong><small>₱2,306 average job</small><div class="sparkline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-          <article class="metric-card accent-blue"><div class="metric-top"><span>Open jobs</span><span class="metric-badge neutral">3 bays</span></div><strong id="openMetric">5</strong><small>2 waiting for parts</small><div class="progress-line"><i style="width:62%"></i></div><div class="progress-label"><span>Bay capacity</span><b>62%</b></div></article>
-          <article class="metric-card accent-green"><div class="metric-top"><span>Stock health</span><span class="metric-badge good">Good</span></div><strong id="stockMetric">94%</strong><small>3 items need attention</small><div class="progress-line green"><i style="width:94%"></i></div><div class="progress-label"><span>Available inventory</span><b>94%</b></div></article>
-        </div>
+    <section class="section services-section" id="services"><div class="container"><div class="section-heading reveal"><div><span class="kicker dark"><i></i> What we do</span><h2>Small fixes.<br><em>Big peace of mind.</em></h2></div><p>From a quick puncture repair to everyday vehicle care, the Orion-SP team keeps the work clear, careful, and made for your drive.</p></div><div class="service-grid"><article class="service-card featured reveal"><div class="card-number">01</div><div class="service-icon wheel-icon">◉</div><h3>Vulcanizing</h3><p>Proper puncture repair that gets you safely back on the road.</p><a href="#contact" class="card-link">Ask about service <span>↗</span></a></article><article class="service-card reveal"><div class="card-number">02</div><div class="service-icon">⌁</div><h3>Tire service</h3><p>Tire checks, changes, and care for cars, SUVs, and pickups.</p><a href="#contact" class="card-link">Ask about service <span>↗</span></a></article><article class="service-card reveal"><div class="card-number">03</div><div class="service-icon">↻</div><h3>Oil change &amp; care</h3><p>Practical maintenance to help your vehicle keep going smoothly.</p><a href="#contact" class="card-link">Ask about service <span>↗</span></a></article></div></div></section>
 
-        <div class="dashboard-grid">
-          <article class="panel jobs-panel"><div class="panel-heading"><div><span class="eyebrow">Live board</span><h2>Today’s service jobs</h2></div><button class="text-button" data-view-link="jobs">View all <span>→</span></button></div><div class="job-list" id="dashboardJobs"></div></article>
-          <div class="side-stack"><article class="panel schedule-panel"><div class="panel-heading"><div><span class="eyebrow">Next up</span><h2>Bay schedule</h2></div><span class="live-pill"><i></i>Live</span></div><div class="schedule-item"><span class="time">09:30</span><div><strong>Bay 1 · Marites D.</strong><small>Wheel alignment · SUV</small></div><span class="schedule-dot coral"></span></div><div class="schedule-item"><span class="time">10:15</span><div><strong>Bay 2 · Carlo R.</strong><small>Patch &amp; balance · Sedan</small></div><span class="schedule-dot gold"></span></div><div class="schedule-item"><span class="time">11:00</span><div><strong>Bay 3 · Walk-in</strong><small>Tire change · Pickup</small></div><span class="schedule-dot blue"></span></div></article><article class="panel stock-panel"><div class="panel-heading"><div><span class="eyebrow">Inventory watch</span><h2>Needs attention</h2></div><button class="text-button" data-view-link="inventory">Manage <span>→</span></button></div><div class="stock-alert"><span class="stock-icon tire">◉</span><div><strong>195/65 R15 tire</strong><small>Only 2 left in stock</small></div><span class="warning-tag">Low</span></div><div class="stock-alert"><span class="stock-icon oil">⌁</span><div><strong>Wheel weights</strong><small>Reorder point reached</small></div><span class="warning-tag">Order</span></div></article></div>
-        </div>
-      </section>
+    <section class="feature-band" id="tyres"><div class="container feature-layout"><div class="feature-copy reveal"><span class="kicker"><i></i> Find your fit</span><h2>The right tire changes<br><em>the whole drive.</em></h2><p>Need a replacement? Tell us your vehicle and we’ll help you find a tire that fits your road, your budget, and your everyday.</p><a href="#contact" class="button light">Ask about tires <span>→</span></a></div><div class="tyre-cards reveal delay"><div class="tyre-card"><span>For city drives</span><strong>Comfort</strong><small>Quiet, smooth, dependable</small><i>01</i></div><div class="tyre-card red"><span>For long roads</span><strong>Grip</strong><small>Stable in every turn</small><i>02</i></div><div class="tyre-card outline"><span>For tough days</span><strong>All-terrain</strong><small>Ready when the road isn't</small><i>03</i></div></div></div></section>
 
-      <section class="view" id="jobsView">
-        <div class="page-heading"><div><span class="eyebrow">Operations</span><h1>Service jobs</h1><p>Keep every customer, vehicle, and bay moving together.</p></div><button class="button primary" data-action="new-job">+ New service job</button></div>
-        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="jobSearch" type="search" placeholder="Search by customer, vehicle, or job..."></div><div class="filter-group"><button class="filter-button active" data-job-filter="all">All jobs</button><button class="filter-button" data-job-filter="waiting">Waiting</button><button class="filter-button" data-job-filter="progress">In progress</button><button class="filter-button" data-job-filter="ready">Ready</button></div></div>
-        <article class="panel table-panel"><div class="table-heading"><div><h2>Job queue</h2><span id="jobCount">8 active jobs</span></div><button class="icon-button">↕</button></div><div class="table-wrap"><table><thead><tr><th>Customer / vehicle</th><th>Service</th><th>Bay</th><th>Assigned to</th><th>Status</th><th></th></tr></thead><tbody id="jobsTable"></tbody></table></div></article>
-      </section>
+    <section class="section story-section" id="about"><div class="container story-layout"><div class="story-stamp reveal">O<br><small>ORION<br>GARAGE</small></div><div class="story-copy reveal"><span class="kicker dark"><i></i> Why Orion</span><h2>Good work is<br><em>felt on the road.</em></h2><p>We’re a local tire shop built around one simple promise: no confusing upsells, no rushed fixes, and no customer leaving without knowing what comes next.</p><div class="story-stats"><div><strong>8+</strong><span>years on the road</span></div><div><strong>3k</strong><span>drivers served</span></div><div><strong>1</strong><span>honest standard</span></div></div></div><div class="quote-card reveal delay"><span class="quote-mark">“</span><p>They explained the problem clearly, fixed it quickly, and made sure I felt safe before leaving.</p><strong>— A local Orion driver</strong></div></div></section>
 
-      <section class="view" id="inventoryView">
-        <div class="page-heading"><div><span class="eyebrow">Stock room</span><h1>Inventory</h1><p>Know what’s ready for today’s next repair.</p></div><button class="button primary" data-action="new-item">+ Add inventory</button></div>
-        <div class="inventory-summary"><div><span>Total SKUs</span><strong id="skuCount">24</strong></div><div><span>Stock value</span><strong>₱284,600</strong></div><div><span>Low stock</span><strong class="danger-text" id="lowStockCount">3</strong></div><div><span>Last updated</span><strong>Just now</strong></div></div>
-        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="inventorySearch" type="search" placeholder="Search item, brand, or category..."></div><div class="filter-group"><button class="filter-button active" data-stock-filter="all">All items</button><button class="filter-button" data-stock-filter="tires">Tires</button><button class="filter-button" data-stock-filter="parts">Parts</button><button class="filter-button" data-stock-filter="low">Low stock</button></div></div>
-        <article class="panel table-panel"><div class="table-heading"><div><h2>Inventory list</h2><span>Updated automatically in this browser</span></div></div><div class="table-wrap"><table><thead><tr><th>Item</th><th>Category</th><th>Brand</th><th>On hand</th><th>Unit cost</th><th>Status</th><th></th></tr></thead><tbody id="inventoryTable"></tbody></table></div></article>
-      </section>
+    <section class="contact-section" id="contact"><div class="container contact-layout"><div class="contact-copy"><span class="kicker"><i></i> Find Orion-SP</span><h2>Let's get your<br><em>drive sorted.</em></h2><p>Visit us near South Crest School in Putatan, Muntinlupa. Call ahead or send a message so we can help you with the right next step.</p><div class="contact-details"><a href="tel:+639564210638"><span>Call or text</span><strong>+63 956 421 0638</strong></a><a href="https://www.facebook.com/210048992181774/" target="_blank" rel="noreferrer"><span>Facebook</span><strong>Message Orion-SP ↗</strong></a></div></div><form class="contact-form" id="contactForm"><div class="form-row"><label><span>Your name</span><input required name="name" placeholder="How should we call you?"></label><label><span>Mobile number</span><input required name="phone" placeholder="09xx xxx xxxx"></label></div><label><span>What do you need?</span><select name="service"><option>Vulcanizing / puncture repair</option><option>Tire service</option><option>Oil change &amp; vehicle care</option><option>Just a quick check</option></select></label><button class="button primary" type="submit">Send inquiry <span>↗</span></button><small>For a real appointment, call or message the shop directly.</small></form></div></section>
+  </main>
 
-      <section class="view" id="customersView">
-        <div class="page-heading"><div><span class="eyebrow">Customer book</span><h1>Customers</h1><p>Build trust by remembering every vehicle and visit.</p></div><button class="button primary" data-action="new-customer">+ Add customer</button></div>
-        <div class="customer-grid" id="customerGrid"></div>
-      </section>
-    </main>
-  </div>
-
-  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close icon-button" id="modalClose">×</button><div id="modalContent"></div></div></div>
-  <div class="toast" id="toast"><span>✓</span><div><strong id="toastTitle">Saved</strong><small id="toastMessage">Your changes are saved locally.</small></div></div>
+  <footer class="site-footer"><div class="container footer-row"><a class="brand" href="#home"><span class="brand-mark">O</span><span class="brand-name">ORION-SP<span>VULCANIZING &amp; TIRES</span></span></a><span>© <span id="year"></span> Orion-SP. Made for better drives.</span><div><a href="#services">Services</a><a href="#contact">Contact</a><a href="#home">Back to top ↑</a></div></div></footer>
+  <div class="toast" id="toast"><span>✓</span><div><strong>Message ready</strong><small>We’ll be in touch during shop hours.</small></div></div>
   <script type="module" src="/app.js"></script>
 </body>
 </html>

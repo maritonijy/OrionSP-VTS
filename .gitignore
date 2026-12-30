@@ -13,5 +13,4 @@ obj/
 App.config
 node_modules/
 Orion.Web/dist/
-Orion.Web/.env
 
