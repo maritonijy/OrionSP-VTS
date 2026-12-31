@@ -92,6 +92,13 @@
 .payment-art-methods{display:none}
 @media(max-width:900px){.payment-art{padding:0;justify-items:start}.payment-art img{width:min(100%,560px);max-height:480px}}
 
+/* Keep the card illustration and payment brands as separate, balanced elements. */
+.payment-art{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(150px,.65fr);gap:22px;align-items:center;justify-items:center;padding:22px 0 22px 24px}
+.payment-art>img{width:100%;max-width:420px;height:auto;max-height:none}
+.payment-art-logos{display:flex;align-items:center;justify-content:center;width:100%}
+.payment-art-logos img{display:block;width:100%;max-width:270px;height:auto;mix-blend-mode:multiply}
+@media(max-width:900px){.payment-art{grid-template-columns:1fr;gap:18px;padding:0}.payment-art>img{max-width:560px}.payment-art-logos img{max-width:460px}}
+
 /* Keep remaining red surfaces in the same burgundy family. */
 .service-art-red{background:linear-gradient(135deg,#6f1527,#8f1d32)}
 .about-visual{background:linear-gradient(145deg,#6f1527,#8f1d32 62%,#090909 63%)}
