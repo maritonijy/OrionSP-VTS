@@ -41,7 +41,7 @@ document.querySelectorAll(".site-nav a, .brand, .nav-cta, .button, .card-link, .
   });
 });
 
-document.querySelectorAll('a[href="#community"], a[href="https://www.facebook.com/210048992181774/"], a[href="https://www.facebook.com/share/17qcM7W5uo/"]').forEach((link) => {
+document.querySelectorAll('a[href="#community"], a[href="https://www.facebook.com/210048992181774/"], a[href="https://www.facebook.com/share/17qcM7W5uo/"]:not(.outline-button)').forEach((link) => {
   link.href = messengerUrl;
   link.target = "_blank";
   link.rel = "noreferrer";
