@@ -141,3 +141,7 @@ productTabs.querySelectorAll(".product-tab").forEach((tab) => tab.addEventListen
 productPrev.addEventListener("click", () => { productPage -= 1; renderProducts(); });
 productNext.addEventListener("click", () => { productPage += 1; renderProducts(); });
 renderProducts();
+
+document.querySelectorAll(".hero-product-tag").forEach((tag) => tag.addEventListener("click", () => {
+  productTabs.querySelector(`[data-filter="${tag.dataset.filter}"]`)?.click();
+}));
