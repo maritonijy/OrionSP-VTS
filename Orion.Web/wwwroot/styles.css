@@ -156,10 +156,11 @@
   .about-details{align-self:stretch;transform:none;display:flex;flex-direction:column;min-height:100%}
   .about-details-kicker{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 16px}
   .about-facts{flex:0 0 auto}
-  .about-actions{margin-top:auto;padding-top:28px}
+  .about-facts{border-top:0}
+  .about-actions{margin-top:28px;padding-top:0}
 }
 @media(max-width:900px){
-  .about-details-kicker{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+  .about-facts{border-top:0}
 }
 
 /* Give the payment artwork equal room for the card visual and logo collage. */
