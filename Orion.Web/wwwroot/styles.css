@@ -27,3 +27,4 @@
 @media(max-width:900px){.payment-layout{grid-template-columns:1fr;gap:45px}.payment-copy{max-width:700px}.payment-poster{max-width:520px;margin:auto}}
 @media(max-width:650px){.payment-section{padding:70px 0}.payment-poster{max-width:430px}.brand-logo{width:34px;height:34px}.footer-row .brand-logo{width:30px;height:30px}}
 .hero-tire-photo{position:relative;z-index:1;width:min(560px,96%);height:auto;display:block;filter:drop-shadow(0 24px 30px rgba(0,0,0,.55));mix-blend-mode:screen}.hero-art:has(.hero-tire-photo) .art-label.bottom{bottom:24px}
+.service-item:first-child .catalog-art{background-image:url('/assets/orion-service-worker.png');background-size:cover;background-position:center 42%}.service-item:first-child .catalog-art:before{background:linear-gradient(180deg,rgba(0,0,0,.18),transparent 42%,rgba(0,0,0,.78))}
