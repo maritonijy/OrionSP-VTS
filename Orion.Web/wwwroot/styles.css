@@ -141,6 +141,14 @@
   .about-details{grid-column:1;grid-row:2;align-self:start}
 }
 
+/* Reference layout: intro and large photo left, shop details right. */
+@media(min-width:901px){
+  .about-layout{grid-template-columns:1.15fr .85fr;grid-template-rows:auto 1fr;gap:28px 80px}
+  .about-intro{grid-column:1;grid-row:1}
+  .about-visual{grid-column:1;grid-row:2;align-self:start}
+  .about-details{grid-column:2;grid-row:1 / span 2;align-self:start}
+}
+
 /* Give the payment artwork equal room for the card visual and logo collage. */
 @media(min-width:901px){
   .payment-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:70px}
