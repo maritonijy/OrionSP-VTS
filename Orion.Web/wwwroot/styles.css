@@ -149,6 +149,8 @@
   .about-details{grid-column:2;grid-row:1 / span 2;align-self:start}
 }
 
+@media(min-width:901px){.about-details{align-self:end}}
+
 /* Give the payment artwork equal room for the card visual and logo collage. */
 @media(min-width:901px){
   .payment-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:70px}
