@@ -22,6 +22,10 @@ document.querySelectorAll(".site-nav a, .brand, .nav-cta, .button, .card-link, .
   });
 });
 
+document.querySelectorAll('a[href="#community"]').forEach((link) => {
+  link.href = "tel:+639564210638";
+});
+
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
@@ -94,10 +98,3 @@ document.querySelectorAll(".product-tab").forEach((tab) => tab.addEventListener(
 productPrev.addEventListener("click", () => { productPage -= 1; renderProducts(); });
 productNext.addEventListener("click", () => { productPage += 1; renderProducts(); });
 renderProducts();
-
-document.querySelector("#contactForm").addEventListener("submit", (event) => {
-  event.preventDefault();
-  event.currentTarget.reset();
-  toast.classList.add("show");
-  window.setTimeout(() => toast.classList.remove("show"), 3600);
-});
