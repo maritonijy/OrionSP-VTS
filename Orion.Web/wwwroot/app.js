@@ -146,3 +146,41 @@ renderProducts();
 document.querySelectorAll(".hero-product-tag").forEach((tag) => tag.addEventListener("click", () => {
   productTabs.querySelector(`[data-filter="${tag.dataset.filter}"]`)?.click();
 }));
+
+const shopfrontImage = document.querySelector(".about-visual img");
+if (shopfrontImage) {
+  const lightbox = document.createElement("div");
+  lightbox.className = "image-lightbox";
+  lightbox.innerHTML = `<div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="Expanded shop image"><button class="image-lightbox-close" type="button" aria-label="Close image">×</button><img alt="${shopfrontImage.alt}"></div>`;
+  lightbox.querySelector("img").src = shopfrontImage.src;
+  document.body.appendChild(lightbox);
+
+  const closeLightbox = () => {
+    lightbox.classList.remove("open");
+    document.body.classList.remove("lightbox-open");
+  };
+  const openLightbox = () => {
+    lightbox.classList.add("open");
+    document.body.classList.add("lightbox-open");
+    lightbox.querySelector(".image-lightbox-close").focus();
+  };
+
+  shopfrontImage.classList.add("lightbox-trigger");
+  shopfrontImage.tabIndex = 0;
+  shopfrontImage.setAttribute("role", "button");
+  shopfrontImage.setAttribute("aria-label", "View larger shop image");
+  shopfrontImage.addEventListener("click", openLightbox);
+  shopfrontImage.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openLightbox();
+    }
+  });
+  lightbox.querySelector(".image-lightbox-close").addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+  });
+}
