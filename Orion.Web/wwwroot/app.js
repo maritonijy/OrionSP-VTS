@@ -2,6 +2,7 @@ const header = document.querySelector("#siteHeader");
 const menuToggle = document.querySelector("#menuToggle");
 const nav = document.querySelector("#siteNav");
 const toast = document.querySelector("#toast");
+const messengerUrl = "https://www.facebook.com/share/17qcM7W5uo/";
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
@@ -22,8 +23,10 @@ document.querySelectorAll(".site-nav a, .brand, .nav-cta, .button, .card-link, .
   });
 });
 
-document.querySelectorAll('a[href="#community"]').forEach((link) => {
-  link.href = "tel:+639564210638";
+document.querySelectorAll('a[href="#community"], a[href="https://www.facebook.com/210048992181774/"]').forEach((link) => {
+  link.href = messengerUrl;
+  link.target = "_blank";
+  link.rel = "noreferrer";
 });
 
 const revealObserver = new IntersectionObserver((entries) => {
