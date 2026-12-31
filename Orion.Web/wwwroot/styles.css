@@ -195,7 +195,7 @@
   .payment-copy h2 em{white-space:nowrap}
   .payment-layout{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);gap:36px}
   .payment-pills{flex-wrap:nowrap;gap:6px}
-  .payment-pills span{padding:8px 10px;font-size:9px;white-space:nowrap}
+  .payment-pills span{flex:1;min-width:0;padding:11px 10px;font-size:10px;text-align:center;white-space:nowrap}
   .payment-art-logos img{max-width:700px}
 }
 
