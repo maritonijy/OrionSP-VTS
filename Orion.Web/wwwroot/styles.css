@@ -85,3 +85,10 @@
 .service-art-red{background:linear-gradient(135deg,#6f1527,#8f1d32)}
 .about-visual{background:linear-gradient(145deg,#6f1527,#8f1d32 62%,#090909 63%)}
 .about-visual strong em,.about-visual small{color:#d596a3}
+
+/* Minimal public footer. */
+.site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
+.footer-minimal{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
+.footer-minimal strong{font:700 11px var(--display);letter-spacing:.12em}
+.footer-minimal span{color:#999;font:400 10px var(--display)}
+@media(max-width:650px){.site-footer{padding:14px 0}.footer-minimal strong{font-size:9px;letter-spacing:.08em}.footer-minimal span{font-size:9px}}

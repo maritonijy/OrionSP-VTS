@@ -4,7 +4,8 @@ const nav = document.querySelector("#siteNav");
 const toast = document.querySelector("#toast");
 const messengerUrl = "https://m.me/210048992181774";
 
-document.querySelector("#year").textContent = new Date().getFullYear();
+const yearElement = document.querySelector("#year");
+if (yearElement) yearElement.textContent = "2026";
 
 
 let lastScrollY = window.scrollY;
