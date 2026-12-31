@@ -88,15 +88,37 @@ serviceSortButtons.forEach((button) => button.addEventListener("click", () => {
 }));
 
 const productCards = [...document.querySelectorAll(".product-card")];
+const productTabs = document.querySelector(".product-tabs");
 const productPrev = document.querySelector("#productPrev");
 const productNext = document.querySelector("#productNext");
 const productPageLabel = document.querySelector("#productPageLabel");
+const productEmpty = document.createElement("p");
 const productsPerPage = 8;
-let productFilter = "all";
+const productTagDefinitions = [
+  ["general", "General"],
+  ["brand-new", "Brand-new tires"],
+  ["surplus", "Surplus tires"],
+  ["car", "Car tires"],
+  ["motorcycle", "Motorcycle tires"],
+  ["mags", "Mags & wheels"],
+  ["accessories", "Tire accessories"],
+  ["commercial", "Truck, van & bus tires"]
+];
+productTabs.innerHTML = productTagDefinitions.map(([filter, label], index) => `<button type="button" class="product-tab${index === 0 ? " active" : ""}" data-filter="${filter}">${label}</button>`).join("");
+productEmpty.className = "product-empty";
+productEmpty.textContent = "No listed items in this category yet. Message Orion for current availability.";
+productEmpty.hidden = true;
+document.querySelector("#productGrid").after(productEmpty);
+productCards.forEach((card, index) => {
+  card.dataset.tags = index < 6
+    ? `general car ${index === 2 || index === 3 ? "surplus" : "brand-new"}`
+    : "general mags";
+});
+let productFilter = "general";
 let productPage = 1;
 
 const renderProducts = () => {
-  const visibleCards = productCards.filter((card) => productFilter === "all" || card.dataset.type === productFilter);
+  const visibleCards = productCards.filter((card) => card.dataset.tags.split(" ").includes(productFilter));
   const pageCount = Math.max(1, Math.ceil(visibleCards.length / productsPerPage));
   productPage = Math.min(productPage, pageCount);
   const firstCard = (productPage - 1) * productsPerPage;
@@ -106,10 +128,11 @@ const renderProducts = () => {
   productPrev.disabled = productPage === 1;
   productNext.disabled = productPage === pageCount;
   productPageLabel.textContent = `Page ${productPage} of ${pageCount}`;
+  productEmpty.hidden = visibleCards.length > 0;
 };
 
-document.querySelectorAll(".product-tab").forEach((tab) => tab.addEventListener("click", () => {
-  document.querySelectorAll(".product-tab").forEach((item) => item.classList.remove("active"));
+productTabs.querySelectorAll(".product-tab").forEach((tab) => tab.addEventListener("click", () => {
+  productTabs.querySelectorAll(".product-tab").forEach((item) => item.classList.remove("active"));
   tab.classList.add("active");
   productFilter = tab.dataset.filter;
   productPage = 1;
