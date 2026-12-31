@@ -213,6 +213,9 @@
 @media(max-width:650px){.hero-foot .hero-callout{display:none}}
 .about-facts span{font-size:12px}
 .about-facts strong{font-size:14px}
+.about-actions{position:relative}
+.about-actions.contact-highlight:after{content:"";position:absolute;inset:-12px;border:2px solid var(--red-dark);border-radius:10px;background:radial-gradient(ellipse at center,rgba(143,29,50,.18),transparent 68%);box-shadow:0 0 0 5px rgba(143,29,50,.08),0 0 28px rgba(143,29,50,.3);pointer-events:none;animation:contact-pulse 1.9s ease both}
+@keyframes contact-pulse{0%{opacity:0;transform:scale(.96)}20%,75%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.03)}}
 
 .lightbox-trigger{cursor:zoom-in}
 .lightbox-trigger:focus-visible{outline:2px solid var(--red);outline-offset:4px}

@@ -23,6 +23,16 @@ if (callAheadNotice) {
   aboutLink.className = "hero-callout";
   aboutLink.href = "#about";
   aboutLink.innerHTML = callAheadNotice.innerHTML;
+  aboutLink.addEventListener("click", (event) => {
+    event.preventDefault();
+    document.querySelector("#about")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    const contactActions = document.querySelector(".about-actions");
+    if (contactActions) {
+      contactActions.classList.remove("contact-highlight");
+      requestAnimationFrame(() => contactActions.classList.add("contact-highlight"));
+      window.setTimeout(() => contactActions.classList.remove("contact-highlight"), 1900);
+    }
+  });
   callAheadNotice.replaceWith(aboutLink);
 }
 
