@@ -32,4 +32,5 @@
 @media(max-width:900px){.product-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.product-grid{grid-template-columns:1fr}}
 .product-card:nth-child(7) .product-art,.product-card:nth-child(8) .product-art{background-image:url('/assets/orion-products.png')}
+.site-header.header-hidden{transform:translateY(-110%)}
 .ticker{background:#7f1022}.ticker-track{width:max-content!important;justify-content:flex-start!important;gap:0!important;animation:tickerScroll 28s linear infinite}.ticker-loop{display:flex;align-items:center;gap:40px;padding-right:40px}.ticker:hover .ticker-track{animation-play-state:paused}.ticker b{color:#ffb0b8}@keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}

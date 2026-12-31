@@ -7,8 +7,25 @@ const messengerUrl = "https://www.facebook.com/share/17qcM7W5uo/";
 document.querySelector("#year").textContent = new Date().getFullYear();
 
 
+let lastScrollY = window.scrollY;
+
 window.addEventListener("scroll", () => {
-  header.classList.toggle("scrolled", window.scrollY > 30);
+  const currentScrollY = window.scrollY;
+  header.classList.toggle("scrolled", currentScrollY > 30);
+
+  if (currentScrollY <= 80 || currentScrollY < lastScrollY - 4) {
+    header.classList.remove("header-hidden");
+  } else if (currentScrollY > lastScrollY + 4) {
+    header.classList.add("header-hidden");
+  }
+
+  lastScrollY = currentScrollY;
+});
+
+window.addEventListener("mousemove", (event) => {
+  if (event.clientY <= 90) {
+    header.classList.remove("header-hidden");
+  }
 });
 
 menuToggle.addEventListener("click", () => {
