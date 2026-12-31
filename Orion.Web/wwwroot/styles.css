@@ -355,3 +355,15 @@ body.lightbox-open{overflow:hidden}
   .hero-foot{width:calc(100% - 24px);font-size:6.5px}
 }
 
+/* Let About copy wrap naturally on phones instead of breaking at the desktop line break. */
+@media(max-width:650px){
+  .about-copy-break{display:none}
+  .about-intro h2{font-size:clamp(32px,10vw,41px);line-height:.96;margin-top:14px}
+  .about-intro>p{font-size:12px;line-height:1.65;max-width:100%;margin-top:20px}
+}
+
+@media(max-width:390px){
+  .about-intro h2{font-size:clamp(30px,10vw,37px)}
+  .about-intro>p{font-size:11px}
+}
+
