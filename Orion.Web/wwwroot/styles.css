@@ -211,6 +211,7 @@
 .outline-button:hover{background:transparent;border-color:var(--red);color:var(--text)}
 .hero-callout{color:inherit;text-decoration:none;cursor:pointer}.hero-callout:hover{color:#fff}
 @media(max-width:650px){.hero-foot .hero-callout{display:none}}
+.hero>.ticker{position:absolute;left:0;right:0;bottom:0;z-index:4}
 .about-facts span{font-size:12px}
 .about-facts strong{font-size:14px}
 .about-actions{position:relative}
@@ -284,4 +285,24 @@ body.lightbox-open{overflow:hidden}
   .payment-art-logos img{width:min(100%,520px);max-width:520px}
   .about-intro h2{font-size:clamp(38px,11vw,52px)}
   .about-visual img{aspect-ratio:1.5 / 1}
+}
+
+/* Compact mobile landing page while preserving readable spacing. */
+@media(max-width:900px){
+  .hero{min-height:800px}
+  .hero-content{min-height:740px;padding-top:125px}
+}
+@media(max-width:650px){
+  .hero{min-height:760px}
+  .hero-content{min-height:700px;padding-top:92px}
+  .hero-copy{padding-bottom:190px}
+  .hero h1{margin:16px 0 18px}
+  .hero-copy>p{margin-bottom:20px}
+  .hero-note{margin-top:22px}
+  .hero-art{height:250px;bottom:58px}
+  .hero-foot{bottom:38px}
+  .hero>.ticker{padding:8px 0}
+  .section{padding:60px 0}
+  .payment-section{padding:55px 0 60px}
+  .about-section{padding:60px 0 38px}
 }
