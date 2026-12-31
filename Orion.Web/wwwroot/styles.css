@@ -59,3 +59,16 @@
   .hero-foot{gap:24px}
   .hero-foot span:first-child{min-width:0;white-space:nowrap}
 }
+
+/* Give the payment section a cleaner, Canva-style composition with more breathing room. */
+.payment-section{min-height:0;padding:88px 0 96px}
+.payment-layout{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:100px;align-items:center}
+.payment-copy{max-width:620px}
+.payment-copy h2{font-size:clamp(42px,4vw,60px);line-height:1.02;letter-spacing:-.065em;max-width:640px}
+.payment-copy p{max-width:500px;margin:30px 0 32px}
+.payment-pills{gap:10px;margin-bottom:34px}
+.payment-pills span{padding:10px 14px;font-size:10.5px}
+.payment-art{padding:22px 0 22px 24px;justify-items:end}
+.payment-art img{width:min(100%,590px);max-height:520px}
+@media(max-width:1100px){.payment-layout{gap:60px}.payment-art{padding-left:0}}
+@media(max-width:900px){.payment-section{padding:72px 0 78px}.payment-layout{grid-template-columns:1fr;gap:35px}.payment-art{justify-items:center}.payment-art img{width:min(100%,560px);max-height:440px}}
