@@ -189,6 +189,14 @@
   .payment-art-logos img{width:min(100%,620px);max-width:620px}
 }
 
+@media(min-width:901px){
+  .payment-copy h2 em{white-space:nowrap}
+  .payment-layout{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);gap:36px}
+  .payment-pills{flex-wrap:nowrap;gap:6px}
+  .payment-pills span{padding:8px 10px;font-size:9px;white-space:nowrap}
+  .payment-art-logos img{max-width:700px}
+}
+
 /* Minimal public footer. */
 .site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
 .footer-minimal{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:24px;text-align:left}
