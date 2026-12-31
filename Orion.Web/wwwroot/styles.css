@@ -141,6 +141,14 @@
   .about-details{grid-column:1;grid-row:2;align-self:start}
 }
 
+/* Give the payment artwork equal room for the card visual and logo collage. */
+@media(min-width:901px){
+  .payment-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:70px}
+  .payment-art{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding:10px 0}
+  .payment-art>img{max-width:420px}
+  .payment-art-logos img{max-width:360px}
+}
+
 /* Minimal public footer. */
 .site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
 .footer-minimal{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
