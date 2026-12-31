@@ -200,6 +200,7 @@
 /* Minimal public footer. */
 .site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
 .footer-minimal{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:24px;text-align:left}
+.footer-minimal{width:auto;max-width:none;margin:0;padding-left:42px;padding-right:42px}
 .footer-minimal strong{font:700 11px var(--display);letter-spacing:.12em}
 .footer-minimal span{color:#999;font:400 10px var(--display);text-align:right}
-@media(max-width:650px){.site-footer{padding:14px 0}.footer-minimal{flex-direction:column;gap:4px;text-align:center}.footer-minimal strong{font-size:9px;letter-spacing:.08em}.footer-minimal span{font-size:9px;text-align:center}}
+@media(max-width:650px){.site-footer{padding:14px 0}.footer-minimal{width:auto;padding-left:22px;padding-right:22px;flex-direction:column;gap:4px;text-align:center}.footer-minimal strong{font-size:9px;letter-spacing:.08em}.footer-minimal span{font-size:9px;text-align:center}}
