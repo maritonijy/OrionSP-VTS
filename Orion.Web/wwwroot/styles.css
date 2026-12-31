@@ -327,3 +327,31 @@ body.lightbox-open{overflow:hidden}
   .payment-section{padding:55px 0 60px}
   .about-section{padding:60px 0 38px}
 }
+
+/* Phone polish: keep the landing hero compact and separate the tire art from the trust row. */
+@media(max-width:650px){
+  .hero-content{padding-top:78px}
+  .hero-copy{padding-bottom:214px}
+  .hero h1{font-size:clamp(39px,11.5vw,52px);line-height:.94;margin:14px 0 16px}
+  .hero-copy>p{font-size:11px;line-height:1.55;margin-bottom:18px}
+  .hero-actions{gap:8px}
+  .hero-actions .button{padding:11px 12px;font-size:9px;gap:10px}
+  .hero-note{margin-top:18px;font-size:8px;line-height:1.35}
+  .avatar-stack i{width:23px;height:23px}
+  .hero-art{width:88%;height:218px;right:-5%;bottom:86px}
+  .hero-tire-photo{width:100%;opacity:.32}
+  .hero-tags{inset:-4px 0 -4px}
+  .hero-product-tag{font-size:7px;letter-spacing:.06em}
+  .hero-foot{bottom:34px;font-size:7px}
+  .hero>.ticker{padding:7px 0}
+}
+
+@media(max-width:390px){
+  .hero-content{padding-top:70px}
+  .hero-copy{padding-bottom:205px}
+  .hero h1{font-size:clamp(36px,11.5vw,46px)}
+  .hero-copy>p{font-size:10px;max-width:310px}
+  .hero-art{width:92%;height:205px;bottom:82px}
+  .hero-foot{width:calc(100% - 24px);font-size:6.5px}
+}
+
