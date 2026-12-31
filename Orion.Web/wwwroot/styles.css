@@ -177,6 +177,18 @@
 }
 @media(max-width:900px){.payment-art{transform:none}}
 
+/* Show only the enlarged payment-logo collage. */
+@media(min-width:901px){
+  .payment-layout{grid-template-columns:minmax(0,.68fr) minmax(0,1.32fr);gap:42px}
+  .payment-art{display:grid;grid-template-columns:1fr;place-items:center;gap:0;padding:0;transform:none}
+  .payment-art-logos{width:100%;display:flex;align-items:center;justify-content:center}
+  .payment-art-logos img{display:block;width:min(100%,760px);max-width:760px;height:auto;mix-blend-mode:multiply}
+}
+@media(max-width:900px){
+  .payment-art{display:grid;grid-template-columns:1fr;place-items:center;padding:0;transform:none}
+  .payment-art-logos img{width:min(100%,620px);max-width:620px}
+}
+
 /* Minimal public footer. */
 .site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
 .footer-minimal{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:24px;text-align:left}
