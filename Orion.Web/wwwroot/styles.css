@@ -72,3 +72,11 @@
 .payment-art img{width:min(100%,590px);max-height:520px}
 @media(max-width:1100px){.payment-layout{gap:60px}.payment-art{padding-left:0}}
 @media(max-width:900px){.payment-section{padding:72px 0 78px}.payment-layout{grid-template-columns:1fr;gap:35px}.payment-art{justify-items:center}.payment-art img{width:min(100%,560px);max-height:440px}}
+
+/* Stack section heading content into a clean title row and description row. */
+@media(min-width:901px){
+  .section-heading{display:block}
+  .section-heading h2{white-space:nowrap;font-size:clamp(38px,4.25vw,62px)}
+  .section-heading p{max-width:none;margin:24px 0 0;white-space:nowrap}
+}
+@media(max-width:900px){.section-heading h2,.section-heading p{white-space:normal}}
