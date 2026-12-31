@@ -157,6 +157,12 @@
   .payment-art-logos img{max-width:360px}
 }
 
+@media(min-width:901px){
+  .payment-layout{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr);gap:52px}
+  .payment-art{transform:scale(1.14);transform-origin:center center}
+}
+@media(max-width:900px){.payment-art{transform:none}}
+
 /* Minimal public footer. */
 .site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
 .footer-minimal{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:24px;text-align:left}
