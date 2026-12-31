@@ -97,6 +97,13 @@
 .about-visual{background:linear-gradient(145deg,#6f1527,#8f1d32 62%,#090909 63%)}
 .about-visual strong em,.about-visual small{color:#d596a3}
 
+/* Real shopfront photo and stacked About details. */
+.about-visual{min-height:0;background:transparent;padding:0;display:block;overflow:hidden;border-radius:6px}
+.about-visual:before,.about-wheel,.about-visual strong,.about-visual small{display:none}
+.about-visual img{display:block;width:100%;height:auto;aspect-ratio:2 / 1;object-fit:cover}
+.about-facts{grid-template-columns:1fr;gap:0}
+.about-facts div,.about-facts div:last-child{grid-column:auto;border-top:1px solid var(--line);padding:14px 0}
+
 /* Minimal public footer. */
 .site-footer{background:var(--black);border-top:1px solid var(--red);padding:16px 0;color:#fff}
 .footer-minimal{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}
