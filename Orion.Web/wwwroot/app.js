@@ -33,6 +33,45 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
+const serviceCatalog = document.querySelector("#serviceCatalog");
+const serviceSearch = document.querySelector("#serviceSearch");
+const serviceEmpty = document.querySelector("#serviceEmpty");
+const serviceSortButtons = [document.querySelector("#serviceSortAsc"), document.querySelector("#serviceSortDesc")];
+
+const updateServiceCatalog = (direction = "asc") => {
+  const query = serviceSearch.value.trim().toLowerCase();
+  const items = [...serviceCatalog.querySelectorAll(".service-item")];
+  items.sort((a, b) => {
+    const result = a.dataset.name.localeCompare(b.dataset.name);
+    return direction === "desc" ? -result : result;
+  });
+  items.forEach((item) => {
+    const matches = item.dataset.name.toLowerCase().includes(query);
+    item.hidden = !matches;
+    serviceCatalog.appendChild(item);
+  });
+  serviceEmpty.hidden = items.some((item) => !item.hidden);
+};
+
+serviceSearch.addEventListener("input", () => {
+  const active = document.querySelector(".sort-button.active");
+  updateServiceCatalog(active.id.endsWith("Desc") ? "desc" : "asc");
+});
+serviceSortButtons.forEach((button) => button.addEventListener("click", () => {
+  serviceSortButtons.forEach((item) => item.classList.remove("active"));
+  button.classList.add("active");
+  updateServiceCatalog(button.id.endsWith("Desc") ? "desc" : "asc");
+}));
+
+document.querySelectorAll(".product-tab").forEach((tab) => tab.addEventListener("click", () => {
+  document.querySelectorAll(".product-tab").forEach((item) => item.classList.remove("active"));
+  tab.classList.add("active");
+  const filter = tab.dataset.filter;
+  document.querySelectorAll(".product-card").forEach((card) => {
+    card.hidden = filter !== "all" && card.dataset.type !== filter;
+  });
+}));
+
 document.querySelector("#contactForm").addEventListener("submit", (event) => {
   event.preventDefault();
   event.currentTarget.reset();
