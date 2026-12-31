@@ -95,13 +95,13 @@ const productPageLabel = document.querySelector("#productPageLabel");
 const productEmpty = document.createElement("p");
 const productsPerPage = 8;
 const productTagDefinitions = [
-  ["general", "General"],
   ["tire", "All tires"],
   ["brand-new", "Brand-new tires"],
   ["surplus", "Surplus tires"],
   ["car", "Car tires"],
   ["motorcycle", "Motorcycle tires"],
-  ["mags", "Mags & wheels"],
+  ["mags", "Mags"],
+  ["wheels", "Wheels"],
   ["accessories", "Tire accessories"]
 ];
 productTabs.innerHTML = productTagDefinitions.map(([filter, label], index) => `<button type="button" class="product-tab${index === 0 ? " active" : ""}" data-filter="${filter}">${label}</button>`).join("");
@@ -111,10 +111,10 @@ productEmpty.hidden = true;
 document.querySelector("#productGrid").after(productEmpty);
 productCards.forEach((card, index) => {
   card.dataset.tags = index < 6
-    ? `general tire car ${index === 2 || index === 3 ? "surplus" : "brand-new"}`
-    : "general mags";
+    ? `tire car ${index === 2 || index === 3 ? "surplus" : "brand-new"}`
+    : "mags wheels";
 });
-let productFilter = "general";
+let productFilter = "tire";
 let productPage = 1;
 
 const renderProducts = () => {
