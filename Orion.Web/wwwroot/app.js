@@ -4,6 +4,16 @@ const nav = document.querySelector("#siteNav");
 const toast = document.querySelector("#toast");
 const messengerUrl = "https://m.me/210048992181774";
 
+const siteNavLinks = [...document.querySelectorAll(".site-nav a")];
+const updateActiveNav = () => {
+  const currentHash = window.location.hash || "#home";
+  siteNavLinks.forEach((link) => {
+    link.classList.toggle("active", link.getAttribute("href") === currentHash);
+  });
+};
+window.addEventListener("hashchange", updateActiveNav);
+updateActiveNav();
+
 const yearElement = document.querySelector("#year");
 if (yearElement) yearElement.textContent = "2026";
 
@@ -26,11 +36,11 @@ if (callAheadNotice) {
   aboutLink.addEventListener("click", (event) => {
     event.preventDefault();
     document.querySelector("#about")?.scrollIntoView({ behavior: "smooth", block: "start" });
-    const contactActions = document.querySelector(".about-actions");
-    if (contactActions) {
-      contactActions.classList.remove("contact-highlight");
-      requestAnimationFrame(() => contactActions.classList.add("contact-highlight"));
-      window.setTimeout(() => contactActions.classList.remove("contact-highlight"), 1900);
+    const contactDetails = document.querySelector(".about-details");
+    if (contactDetails) {
+      contactDetails.classList.remove("contact-highlight");
+      requestAnimationFrame(() => contactDetails.classList.add("contact-highlight"));
+      window.setTimeout(() => contactDetails.classList.remove("contact-highlight"), 1900);
     }
   });
   callAheadNotice.replaceWith(aboutLink);
@@ -141,7 +151,7 @@ productEmpty.hidden = true;
 document.querySelector("#productGrid").after(productEmpty);
 productCards.forEach((card, index) => {
   card.dataset.tags = index < 6
-    ? `tire car ${index === 2 || index === 3 ? "surplus" : "brand-new"}`
+    ? "tire car brand-new"
     : "mags wheels";
 });
 let productFilter = "tire";
