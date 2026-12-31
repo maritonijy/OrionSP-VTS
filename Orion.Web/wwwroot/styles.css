@@ -149,7 +149,7 @@
   .about-details{grid-column:2;grid-row:1 / span 2;align-self:start}
 }
 
-@media(min-width:901px){.about-details{align-self:end}}
+@media(min-width:901px){.about-details{align-self:end;transform:translateY(-80px)}}
 
 /* Give the payment artwork equal room for the card visual and logo collage. */
 @media(min-width:901px){
