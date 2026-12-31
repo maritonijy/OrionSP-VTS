@@ -63,14 +63,37 @@ serviceSortButtons.forEach((button) => button.addEventListener("click", () => {
   updateServiceCatalog(button.id.endsWith("Desc") ? "desc" : "asc");
 }));
 
+const productCards = [...document.querySelectorAll(".product-card")];
+const productPrev = document.querySelector("#productPrev");
+const productNext = document.querySelector("#productNext");
+const productPageLabel = document.querySelector("#productPageLabel");
+const productsPerPage = 8;
+let productFilter = "all";
+let productPage = 1;
+
+const renderProducts = () => {
+  const visibleCards = productCards.filter((card) => productFilter === "all" || card.dataset.type === productFilter);
+  const pageCount = Math.max(1, Math.ceil(visibleCards.length / productsPerPage));
+  productPage = Math.min(productPage, pageCount);
+  const firstCard = (productPage - 1) * productsPerPage;
+  productCards.forEach((card) => {
+    card.hidden = !visibleCards.slice(firstCard, firstCard + productsPerPage).includes(card);
+  });
+  productPrev.disabled = productPage === 1;
+  productNext.disabled = productPage === pageCount;
+  productPageLabel.textContent = `Page ${productPage} of ${pageCount}`;
+};
+
 document.querySelectorAll(".product-tab").forEach((tab) => tab.addEventListener("click", () => {
   document.querySelectorAll(".product-tab").forEach((item) => item.classList.remove("active"));
   tab.classList.add("active");
-  const filter = tab.dataset.filter;
-  document.querySelectorAll(".product-card").forEach((card) => {
-    card.hidden = filter !== "all" && card.dataset.type !== filter;
-  });
+  productFilter = tab.dataset.filter;
+  productPage = 1;
+  renderProducts();
 }));
+productPrev.addEventListener("click", () => { productPage -= 1; renderProducts(); });
+productNext.addEventListener("click", () => { productPage += 1; renderProducts(); });
+renderProducts();
 
 document.querySelector("#contactForm").addEventListener("submit", (event) => {
   event.preventDefault();
