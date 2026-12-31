@@ -7,6 +7,25 @@ const messengerUrl = "https://m.me/210048992181774";
 const yearElement = document.querySelector("#year");
 if (yearElement) yearElement.textContent = "2026";
 
+const sectionLabelUpdates = [
+  [".services-section .section-heading .kicker", "Services"],
+  [".product-section .section-heading .kicker", "Tires & products"],
+  [".payment-copy .kicker", "Payment Methods"]
+];
+sectionLabelUpdates.forEach(([selector, label]) => {
+  const element = document.querySelector(selector);
+  if (element) element.innerHTML = `<i></i> ${label}`;
+});
+
+const callAheadNotice = document.querySelector(".hero-foot span:last-child");
+if (callAheadNotice) {
+  const aboutLink = document.createElement("a");
+  aboutLink.className = "hero-callout";
+  aboutLink.href = "#about";
+  aboutLink.innerHTML = callAheadNotice.innerHTML;
+  callAheadNotice.replaceWith(aboutLink);
+}
+
 
 let lastScrollY = window.scrollY;
 
