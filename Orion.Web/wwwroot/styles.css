@@ -151,6 +151,17 @@
 
 @media(min-width:901px){.about-details{align-self:end;transform:translateY(-80px)}}
 
+/* Keep About details aligned with the section label and balanced beside the shop image. */
+@media(min-width:901px){
+  .about-details{align-self:stretch;transform:none;display:flex;flex-direction:column;min-height:100%}
+  .about-details-kicker{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 16px}
+  .about-facts{flex:0 0 auto}
+  .about-actions{margin-top:auto;padding-top:28px}
+}
+@media(max-width:900px){
+  .about-details-kicker{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+}
+
 /* Give the payment artwork equal room for the card visual and logo collage. */
 @media(min-width:901px){
   .payment-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:70px}
